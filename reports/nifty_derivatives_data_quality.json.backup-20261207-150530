@@ -1,0 +1,407 @@
+{
+  "timezone": "Asia/Kolkata",
+  "updated_at": "2026-12-07T15:05:30.016128+05:30",
+  "futures": {
+    "status": "completed",
+    "contract_symbol": "NIFTY29DEC26FUT",
+    "contract_token": "58875",
+    "contract_expiry": "2026-12-29",
+    "requested_start": "2026-12-07",
+    "requested_end": "2026-12-07",
+    "price_rows_received": 71,
+    "price_rows_saved": 70,
+    "price_overlaps": 68,
+    "incomplete_candles_rejected": 1,
+    "price_actual_start": "2026-12-07T09:15:00+05:30",
+    "price_actual_end": "2026-12-07T15:00:00+05:30",
+    "price_session_rows": {
+      "2026-12-07": {
+        "count": 70,
+        "first_timestamp": "2026-12-07T09:15:00+05:30",
+        "last_timestamp": "2026-12-07T15:00:00+05:30"
+      }
+    },
+    "price_duplicate_timestamps": 0,
+    "price_missing_ohlcv_values": 0,
+    "price_invalid_ohlc_rows": 0,
+    "price_intraday_missing_intervals": 0,
+    "price_outside_regular_session_rows": 0,
+    "price_zero_volume_rows": 0,
+    "oi_rows_received": 70,
+    "oi_rows_saved": 70,
+    "oi_overlaps": 68,
+    "oi_missing_timestamps": 0,
+    "retrieved_at": "2026-12-07T15:05:14.607437+05:30",
+    "data_available_at": "2026-12-07T15:05:14.607437+05:30",
+    "prospective_freshness_enforced": true,
+    "historical_contract_note": "This is one explicitly resolved contract, not a continuous or rolled futures series."
+  },
+  "options_snapshot": {
+    "snapshot_id": "cc9a7ed1-f2e8-432b-8ec5-57df021fd6a6",
+    "expiry": "2026-12-08",
+    "contract_count_expected": 268,
+    "contract_count_saved": 268,
+    "overlaps": 0,
+    "capture_started_at": "2026-12-07T15:05:16.432448+05:30",
+    "capture_completed_at": "2026-12-07T15:05:29.874729+05:30",
+    "conservative_data_available_at": "2026-12-07T15:05:29.874729+05:30",
+    "source_timestamp_min": "2026-12-07T15:05:03+05:30",
+    "source_timestamp_max": "2026-12-07T15:05:29+05:30",
+    "source_age_min_seconds": 0.874729,
+    "source_age_max_seconds": 26.874729,
+    "quotes_older_than_staleness_limit": 0,
+    "staleness_limit_minutes": 5.0,
+    "future_source_timestamp_count": 0,
+    "underlying_symbol": "Nifty 50",
+    "underlying_price": 25814.4,
+    "underlying_source_timestamp": "2026-12-07T15:05:18+05:30",
+    "underlying_retrieved_at": "2026-12-07T15:05:18.792065+05:30",
+    "change_in_open_interest_values": 268,
+    "oi_change_interval_minutes": 6.365153033333333,
+    "feed_time_after_request_count": 0,
+    "availability_deferred_for_feed_timestamp_count": 0,
+    "missing_token_count": 0,
+    "market_data_mode": "FULL",
+    "options_quote_requests_used": 6,
+    "underlying_quote_requests_used": 1,
+    "requests_used": 7,
+    "retrieved_at": "2026-12-07T15:05:29.874729+05:30",
+    "historical_options_chain_available": false,
+    "timestamp_diagnostics": {
+      "valid": true,
+      "failure_reasons": [],
+      "total_contracts_expected": 268,
+      "total_contracts_received": 268,
+      "by_option_type": {
+        "CE": {
+          "contracts_received": 134,
+          "stale_feed_timestamp_count": 0,
+          "stale_trade_timestamp_count": 54,
+          "stale_quote_observation_count": 0,
+          "legacy_any_timestamp_stale_count": 54,
+          "missing_or_invalid_feed_timestamp_count": 0,
+          "missing_trade_timestamp_count": 0
+        },
+        "PE": {
+          "contracts_received": 134,
+          "stale_feed_timestamp_count": 0,
+          "stale_trade_timestamp_count": 44,
+          "stale_quote_observation_count": 0,
+          "legacy_any_timestamp_stale_count": 44,
+          "missing_or_invalid_feed_timestamp_count": 0,
+          "missing_trade_timestamp_count": 0
+        }
+      },
+      "underlying_stale_observation_count": 0,
+      "stale_quote_observation_count": 0,
+      "legacy_any_timestamp_stale_observation_count": 98,
+      "future_dated_observation_count": 0,
+      "stale_trade_only_observation_count": 98,
+      "staleness_threshold_seconds": 300.0,
+      "timezone_policy": "Naive quote timestamps are localized to Asia/Kolkata; timezone-aware timestamps are converted to UTC for age checks.",
+      "freshness_fields": [
+        "source_timestamp (option exchange feed)",
+        "underlying_source_timestamp (underlying exchange feed)"
+      ],
+      "trade_timestamp_policy": "Recorded and checked for future dates, but an old last-trade time does not make a fresh exchange-feed quote stale.",
+      "capture_started_at": "2026-12-07T09:35:16.432448+00:00",
+      "capture_completed_at": "2026-12-07T09:35:29.874729+00:00",
+      "timestamps": {
+        "option_feed": {
+          "timestamp_min_utc": "2026-12-07T09:35:03+00:00",
+          "timestamp_max_utc": "2026-12-07T09:35:29+00:00",
+          "missing_or_invalid_count": 0,
+          "stale_count": 0,
+          "future_count": 0,
+          "age_min_seconds": 0.874729,
+          "age_max_seconds": 26.874729,
+          "stale_age_min_seconds": null,
+          "stale_age_max_seconds": null
+        },
+        "option_trade": {
+          "timestamp_min_utc": "2026-12-01T09:15:04+00:00",
+          "timestamp_max_utc": "2026-12-07T09:35:27+00:00",
+          "missing_or_invalid_count": 0,
+          "stale_count": 98,
+          "future_count": 0,
+          "age_min_seconds": 2.874729,
+          "age_max_seconds": 519625.874729,
+          "stale_age_min_seconds": 335.874729,
+          "stale_age_max_seconds": 519625.874729
+        },
+        "underlying_feed": {
+          "timestamp_min_utc": "2026-12-07T09:35:18+00:00",
+          "timestamp_max_utc": "2026-12-07T09:35:18+00:00",
+          "missing_or_invalid_count": 0,
+          "stale_count": 0,
+          "future_count": 0,
+          "age_min_seconds": 11.874729,
+          "age_max_seconds": 11.874729,
+          "stale_age_min_seconds": null,
+          "stale_age_max_seconds": null,
+          "source_timestamp": "2026-12-07T09:35:18+00:00",
+          "retrieved_at": "2026-12-07T09:35:18.792065+00:00",
+          "age_at_retrieval_seconds": 0.792065
+        },
+        "option_retrieval": {
+          "timestamp_min_utc": "2026-12-07T09:35:20.608010+00:00",
+          "timestamp_max_utc": "2026-12-07T09:35:29.869024+00:00",
+          "missing_or_invalid_count": 0,
+          "stale_count": 0,
+          "future_count": 0,
+          "age_min_seconds": 0.005705,
+          "age_max_seconds": 9.266719,
+          "stale_age_min_seconds": null,
+          "stale_age_max_seconds": null,
+          "retrieval_min_utc": "2026-12-07T09:35:20.608010+00:00",
+          "retrieval_max_utc": "2026-12-07T09:35:29.869024+00:00",
+          "feed_after_retrieval_over_one_minute_count": 0,
+          "trade_after_retrieval_count": 0,
+          "retrieval_after_capture_count": 0
+        }
+      },
+      "timestamp_parse_errors": []
+    }
+  },
+  "source_quality_audit": {
+    "audit_scope": "point-in-time snapshot of derivative files at audit time",
+    "audited_at": null,
+    "audit_timestamp_status": "not recorded for this audit",
+    "futures": {
+      "rows": 307,
+      "total_observations": 307,
+      "date_coverage": {
+        "market_start": "2026-12-01T09:15:00+05:30",
+        "market_end": "2026-12-04T15:30:00+05:30",
+        "availability_start": "2026-12-07T13:18:17.321528+05:30",
+        "availability_end": "2026-12-07T13:18:17.321528+05:30"
+      },
+      "duplicate_timestamp_contract_keys": 0,
+      "out_of_order": false,
+      "missing_ohlcv_values": 0,
+      "missing_required_fields": 0,
+      "invalid_ohlc_or_negative_volume_rows": 0,
+      "missing_intraday_intervals_between_records": 0,
+      "stale_observations_at_collection": 307,
+      "availability_timestamp_invalid_rows": 0,
+      "outside_regular_session_rows": 3,
+      "zero_volume_rows": 0,
+      "sessions": {
+        "2026-12-01": {
+          "rows": 77,
+          "first_timestamp": "2026-12-01T09:15:00+05:30",
+          "last_timestamp": "2026-12-01T15:35:00+05:30"
+        },
+        "2026-12-02": {
+          "rows": 77,
+          "first_timestamp": "2026-12-02T09:15:00+05:30",
+          "last_timestamp": "2026-12-02T15:35:00+05:30"
+        },
+        "2026-12-03": {
+          "rows": 77,
+          "first_timestamp": "2026-12-03T09:15:00+05:30",
+          "last_timestamp": "2026-12-03T15:35:00+05:30"
+        },
+        "2026-12-04": {
+          "rows": 76,
+          "first_timestamp": "2026-12-04T09:15:00+05:30",
+          "last_timestamp": "2026-12-04T15:30:00+05:30"
+        }
+      }
+    },
+    "futures_oi": {
+      "rows": 307,
+      "total_observations": 307,
+      "date_coverage": {
+        "market_start": "2026-12-01T09:15:00+05:30",
+        "market_end": "2026-12-04T15:30:00+05:30",
+        "availability_start": "2026-12-07T13:18:18.793278+05:30",
+        "availability_end": "2026-12-07T13:18:18.793278+05:30"
+      },
+      "duplicate_timestamp_contract_keys": 0,
+      "missing_oi_values": 0,
+      "negative_oi_values": 0,
+      "missing_required_fields": 0,
+      "stale_observations_at_collection": 307,
+      "availability_timestamp_invalid_rows": 0
+    },
+    "options": {
+      "rows": 268,
+      "total_observations": 268,
+      "snapshot_count": 1,
+      "date_coverage": {
+        "market_start": "2026-12-07T13:16:41+05:30",
+        "market_end": "2026-12-07T13:18:47+05:30",
+        "availability_start": "2026-12-07T13:18:47.308045+05:30",
+        "availability_end": "2026-12-07T13:18:47.308045+05:30"
+      },
+      "availability_timestamp_present": true,
+      "duplicate_snapshot_tokens": 0,
+      "partial_snapshots": [],
+      "missing_oi_or_strike_values": 0,
+      "missing_required_fields": 1072,
+      "underlying_timestamp_invalid_rows": 268,
+      "missing_expected_snapshot_intervals": 0,
+      "negative_oi_values": 0,
+      "feed_timestamp_after_request_return_rows": 32,
+      "future_market_timestamps_after_capture": 0,
+      "stale_observation_rows_at_capture": 0,
+      "stale_snapshots": [],
+      "availability_timestamp_invalid_rows": 0,
+      "conservative_data_available_at_by_snapshot": {
+        "5bac7306-6d25-421b-a93e-5c24c28622e0": "2026-12-07T13:18:47.308045+05:30"
+      },
+      "capture_intervals_assessable": false
+    },
+    "development_alignment": {
+      "development_index_candles": 10243,
+      "futures_usable_aligned_samples": 0,
+      "options_usable_aligned_samples": 0,
+      "combined_usable_aligned_samples": 0,
+      "test_partition_accessed": false
+    }
+  },
+  "last_scheduled_collection": {
+    "status": "completed",
+    "cycle_at": "2026-12-07T14:58:50.779008+05:30",
+    "interval_minutes": 5,
+    "futures_status": "completed",
+    "options_status": "completed",
+    "collection_scope": "this_cycle_only",
+    "futures": {
+      "price_rows_received": 69,
+      "price_rows_saved": 68,
+      "oi_rows_received": 68,
+      "oi_rows_saved": 68,
+      "retrieved_at": "2026-12-07T14:58:52.933082+05:30",
+      "data_available_at": "2026-12-07T14:58:52.933082+05:30"
+    },
+    "options": {
+      "snapshot_id": "9b78bc5b-b159-4bc0-b267-00d1b6686453",
+      "expiry": "2026-12-08",
+      "contract_count_expected": 268,
+      "contract_count_saved": 268,
+      "overlaps": 0,
+      "capture_started_at": "2026-12-07T14:58:55.076637+05:30",
+      "capture_completed_at": "2026-12-07T14:59:07.965547+05:30",
+      "conservative_data_available_at": "2026-12-07T14:59:07.965547+05:30",
+      "source_timestamp_min": "2026-12-07T14:58:25+05:30",
+      "source_timestamp_max": "2026-12-07T14:59:07+05:30",
+      "source_age_min_seconds": 0.965547,
+      "source_age_max_seconds": 42.965547,
+      "quotes_older_than_staleness_limit": 0,
+      "staleness_limit_minutes": 5.0,
+      "future_source_timestamp_count": 0,
+      "underlying_symbol": "Nifty 50",
+      "underlying_price": 25809.15,
+      "underlying_source_timestamp": "2026-12-07T14:58:57+05:30",
+      "underlying_retrieved_at": "2026-12-07T14:58:57.447699+05:30",
+      "change_in_open_interest_values": 268,
+      "oi_change_interval_minutes": 100.3442917,
+      "feed_time_after_request_count": 0,
+      "availability_deferred_for_feed_timestamp_count": 0,
+      "missing_token_count": 0,
+      "market_data_mode": "FULL",
+      "options_quote_requests_used": 6,
+      "underlying_quote_requests_used": 1,
+      "requests_used": 7,
+      "retrieved_at": "2026-12-07T14:59:07.965547+05:30",
+      "historical_options_chain_available": false,
+      "timestamp_diagnostics": {
+        "valid": true,
+        "failure_reasons": [],
+        "total_contracts_expected": 268,
+        "total_contracts_received": 268,
+        "by_option_type": {
+          "CE": {
+            "contracts_received": 134,
+            "stale_feed_timestamp_count": 0,
+            "stale_trade_timestamp_count": 48,
+            "stale_quote_observation_count": 0,
+            "legacy_any_timestamp_stale_count": 48,
+            "missing_or_invalid_feed_timestamp_count": 0,
+            "missing_trade_timestamp_count": 0
+          },
+          "PE": {
+            "contracts_received": 134,
+            "stale_feed_timestamp_count": 0,
+            "stale_trade_timestamp_count": 39,
+            "stale_quote_observation_count": 0,
+            "legacy_any_timestamp_stale_count": 39,
+            "missing_or_invalid_feed_timestamp_count": 0,
+            "missing_trade_timestamp_count": 0
+          }
+        },
+        "underlying_stale_observation_count": 0,
+        "stale_quote_observation_count": 0,
+        "legacy_any_timestamp_stale_observation_count": 87,
+        "future_dated_observation_count": 0,
+        "stale_trade_only_observation_count": 87,
+        "staleness_threshold_seconds": 300.0,
+        "timezone_policy": "Naive quote timestamps are localized to Asia/Kolkata; timezone-aware timestamps are converted to UTC for age checks.",
+        "freshness_fields": [
+          "source_timestamp (option exchange feed)",
+          "underlying_source_timestamp (underlying exchange feed)"
+        ],
+        "trade_timestamp_policy": "Recorded and checked for future dates, but an old last-trade time does not make a fresh exchange-feed quote stale.",
+        "capture_started_at": "2026-12-07T09:28:55.076637+00:00",
+        "capture_completed_at": "2026-12-07T09:29:07.965547+00:00",
+        "timestamps": {
+          "option_feed": {
+            "timestamp_min_utc": "2026-12-07T09:28:25+00:00",
+            "timestamp_max_utc": "2026-12-07T09:29:07+00:00",
+            "missing_or_invalid_count": 0,
+            "stale_count": 0,
+            "future_count": 0,
+            "age_min_seconds": 0.965547,
+            "age_max_seconds": 42.965547,
+            "stale_age_min_seconds": null,
+            "stale_age_max_seconds": null
+          },
+          "option_trade": {
+            "timestamp_min_utc": "2026-12-01T09:15:04+00:00",
+            "timestamp_max_utc": "2026-12-07T09:29:04+00:00",
+            "missing_or_invalid_count": 0,
+            "stale_count": 87,
+            "future_count": 0,
+            "age_min_seconds": 3.965547,
+            "age_max_seconds": 519243.965547,
+            "stale_age_min_seconds": 338.965547,
+            "stale_age_max_seconds": 519243.965547
+          },
+          "underlying_feed": {
+            "timestamp_min_utc": "2026-12-07T09:28:57+00:00",
+            "timestamp_max_utc": "2026-12-07T09:28:57+00:00",
+            "missing_or_invalid_count": 0,
+            "stale_count": 0,
+            "future_count": 0,
+            "age_min_seconds": 10.965547,
+            "age_max_seconds": 10.965547,
+            "stale_age_min_seconds": null,
+            "stale_age_max_seconds": null,
+            "source_timestamp": "2026-12-07T09:28:57+00:00",
+            "retrieved_at": "2026-12-07T09:28:57.447699+00:00",
+            "age_at_retrieval_seconds": 0.447699
+          },
+          "option_retrieval": {
+            "timestamp_min_utc": "2026-12-07T09:28:59.056834+00:00",
+            "timestamp_max_utc": "2026-12-07T09:29:07.947748+00:00",
+            "missing_or_invalid_count": 0,
+            "stale_count": 0,
+            "future_count": 0,
+            "age_min_seconds": 0.017799,
+            "age_max_seconds": 8.908713,
+            "stale_age_min_seconds": null,
+            "stale_age_max_seconds": null,
+            "retrieval_min_utc": "2026-12-07T09:28:59.056834+00:00",
+            "retrieval_max_utc": "2026-12-07T09:29:07.947748+00:00",
+            "feed_after_retrieval_over_one_minute_count": 0,
+            "trade_after_retrieval_count": 0,
+            "retrieval_after_capture_count": 0
+          }
+        },
+        "timestamp_parse_errors": []
+      }
+    }
+  }
+}

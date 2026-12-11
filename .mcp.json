@@ -1,0 +1,11 @@
+
+{
+  "servers": {
+    "openai-docs": {
+      "url": "https://developers.openai.com/mcp"
+    },
+    "github": {
+      "url": "https://api.githubcopilot.com/mcp/"
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "folds": [
+    {
+      "fold": 1,
+      "train_rows": 6026,
+      "validation_rows": 962,
+      "train_first": "2024-12-09T13:20:00+05:30",
+      "train_last": "2025-11-28T13:20:00+05:30",
+      "validation_first": "2025-11-28T13:35:00+05:30",
+      "validation_last": "2026-01-23T14:30:00+05:30",
+      "best_iteration": 38,
+      "metrics": {
+        "accuracy": 0.3991683991683992,
+        "balanced_accuracy": 0.3854406130268199,
+        "macro_f1": 0.37137547075786914,
+        "weighted_f1": 0.3838415482779868,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.3380952380952381,
+            "recall": 0.4896551724137931,
+            "f1": 0.4,
+            "support": 290
+          },
+          "SIDEWAYS": {
+            "precision": 0.46208530805687204,
+            "recall": 0.5,
+            "f1": 0.4802955665024631,
+            "support": 390
+          },
+          "UP": {
+            "precision": 0.39166666666666666,
+            "recall": 0.16666666666666666,
+            "f1": 0.23383084577114427,
+            "support": 282
+          }
+        },
+        "multiclass_log_loss": 1.081695590305831,
+        "multiclass_brier_score": 0.6550133407210643,
+        "confusion_matrix": [
+          [
+            142,
+            116,
+            32
+          ],
+          [
+            154,
+            195,
+            41
+          ],
+          [
+            124,
+            111,
+            47
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      }
+    },
+    {
+      "fold": 2,
+      "train_rows": 6990,
+      "validation_rows": 963,
+      "train_first": "2024-12-09T13:20:00+05:30",
+      "train_last": "2026-01-23T14:30:00+05:30",
+      "validation_first": "2026-01-23T14:45:00+05:30",
+      "validation_last": "2026-03-20T13:40:00+05:30",
+      "best_iteration": 101,
+      "metrics": {
+        "accuracy": 0.4122533748701973,
+        "balanced_accuracy": 0.3954605565001484,
+        "macro_f1": 0.3916698107748991,
+        "weighted_f1": 0.4013603843031542,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.3875685557586837,
+            "recall": 0.5921787709497207,
+            "f1": 0.4685082872928177,
+            "support": 358
+          },
+          "SIDEWAYS": {
+            "precision": 0.40816326530612246,
+            "recall": 0.2608695652173913,
+            "f1": 0.3183023872679045,
+            "support": 230
+          },
+          "UP": {
+            "precision": 0.4646840148698885,
+            "recall": 0.3333333333333333,
+            "f1": 0.38819875776397517,
+            "support": 375
+          }
+        },
+        "multiclass_log_loss": 1.0666465310764344,
+        "multiclass_brier_score": 0.6462779983048536,
+        "confusion_matrix": [
+          [
+            212,
+            50,
+            96
+          ],
+          [
+            122,
+            60,
+            48
+          ],
+          [
+            213,
+            37,
+            125
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      }
+    },
+    {
+      "fold": 3,
+      "train_rows": 7955,
+      "validation_rows": 962,
+      "train_first": "2024-12-09T13:20:00+05:30",
+      "train_last": "2026-03-20T13:40:00+05:30",
+      "validation_first": "2026-03-20T13:55:00+05:30",
+      "validation_last": "2026-05-20T14:50:00+05:30",
+      "best_iteration": 54,
+      "metrics": {
+        "accuracy": 0.40540540540540543,
+        "balanced_accuracy": 0.3691861059954982,
+        "macro_f1": 0.3422814298453281,
+        "weighted_f1": 0.36859961932966934,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.39182282793867124,
+            "recall": 0.6388888888888888,
+            "f1": 0.4857444561774023,
+            "support": 360
+          },
+          "SIDEWAYS": {
+            "precision": 0.40425531914893614,
+            "recall": 0.07916666666666666,
+            "f1": 0.13240418118466898,
+            "support": 240
+          },
+          "UP": {
+            "precision": 0.4298780487804878,
+            "recall": 0.38950276243093923,
+            "f1": 0.40869565217391307,
+            "support": 362
+          }
+        },
+        "multiclass_log_loss": 1.072354351953442,
+        "multiclass_brier_score": 0.6502813845998309,
+        "confusion_matrix": [
+          [
+            230,
+            13,
+            117
+          ],
+          [
+            151,
+            19,
+            70
+          ],
+          [
+            206,
+            15,
+            141
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      }
+    },
+    {
+      "fold": 4,
+      "train_rows": 8919,
+      "validation_rows": 963,
+      "train_first": "2024-12-09T13:20:00+05:30",
+      "train_last": "2026-05-20T14:50:00+05:30",
+      "validation_first": "2026-05-20T15:05:00+05:30",
+      "validation_last": "2026-07-16T14:00:00+05:30",
+      "best_iteration": 35,
+      "metrics": {
+        "accuracy": 0.38317757009345793,
+        "balanced_accuracy": 0.3813991245482746,
+        "macro_f1": 0.36039546432567304,
+        "weighted_f1": 0.36081746139564597,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.363013698630137,
+            "recall": 0.6443768996960486,
+            "f1": 0.4644030668127054,
+            "support": 329
+          },
+          "SIDEWAYS": {
+            "precision": 0.38626609442060084,
+            "recall": 0.2980132450331126,
+            "f1": 0.3364485981308411,
+            "support": 302
+          },
+          "UP": {
+            "precision": 0.4589041095890411,
+            "recall": 0.20180722891566266,
+            "f1": 0.2803347280334728,
+            "support": 332
+          }
+        },
+        "multiclass_log_loss": 1.0936709063346746,
+        "multiclass_brier_score": 0.6635437879906474,
+        "confusion_matrix": [
+          [
+            212,
+            73,
+            44
+          ],
+          [
+            177,
+            90,
+            35
+          ],
+          [
+            195,
+            70,
+            67
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "accuracy": {
+      "mean": 0.40000118738436496,
+      "standard_deviation": 0.010759290236471023,
+      "worst_fold": 0.38317757009345793
+    },
+    "balanced_accuracy": {
+      "mean": 0.3828716000176853,
+      "standard_deviation": 0.009414650601559606,
+      "worst_fold": 0.3691861059954982
+    },
+    "macro_f1": {
+      "mean": 0.3664305439259423,
+      "standard_deviation": 0.017896052561291724,
+      "worst_fold": 0.3422814298453281
+    },
+    "weighted_f1": {
+      "mean": 0.37865475332661414,
+      "standard_deviation": 0.015505831346927975,
+      "worst_fold": 0.36081746139564597
+    },
+    "multiclass_log_loss": {
+      "mean": 1.0785918449175955,
+      "standard_deviation": 0.010229958087606418,
+      "worst_fold": 1.0936709063346746
+    },
+    "multiclass_brier_score": {
+      "mean": 0.653779127904099,
+      "standard_deviation": 0.006429872109354537,
+      "worst_fold": 0.6462779983048536
+    }
+  }
+}

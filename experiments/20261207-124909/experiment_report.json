@@ -1,0 +1,2996 @@
+{
+  "created_at": "2026-12-07T12:49:50.121782+05:30",
+  "artifact_root": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909",
+  "source_hashes": {
+    "processed_dataset_sha256": "7e61143cc3c569c5828e52b8f27db5e710947641f97d4b9652dd9d586761afb4",
+    "raw_candles_sha256": "599578bc396c24254be92d0de2d294c125fe55616001860233ea08be94cada79",
+    "production_model_sha256": "93b02124e8b7560cbe3474919dd208bcae243b00a8e5e4f914525463829d9170",
+    "feature_schema_sha256": "d72300c84299789e795ccbebb5a846e4d612d4ae05b018513e8ebe5213ce8c46"
+  },
+  "dataset": {
+    "rows": 12055,
+    "features": 75,
+    "first_timestamp": "2024-12-09T13:20:00+05:30",
+    "last_timestamp": "2026-12-04T15:05:00+05:30",
+    "class_distribution": {
+      "DOWN": {
+        "count": 3971,
+        "percentage": 32.94068851099129
+      },
+      "SIDEWAYS": {
+        "count": 4106,
+        "percentage": 34.060555785980924
+      },
+      "UP": {
+        "count": 3978,
+        "percentage": 32.99875570302779
+      }
+    },
+    "feature_order": [
+      "open",
+      "high",
+      "low",
+      "close",
+      "candle_body",
+      "candle_body_pct",
+      "upper_wick",
+      "lower_wick",
+      "candle_range",
+      "candle_range_pct",
+      "is_bullish",
+      "is_bearish",
+      "previous_candle_return",
+      "consecutive_bullish",
+      "consecutive_bearish",
+      "inside_bar",
+      "bullish_engulfing",
+      "bearish_engulfing",
+      "return_1",
+      "return_3",
+      "return_6",
+      "return_12",
+      "ema_5",
+      "close_to_ema_5",
+      "ema_9",
+      "close_to_ema_9",
+      "ema_20",
+      "close_to_ema_20",
+      "ema_50",
+      "close_to_ema_50",
+      "rsi_7",
+      "rsi_14",
+      "roc_3",
+      "roc_6",
+      "roc_12",
+      "roc_24",
+      "macd",
+      "macd_signal",
+      "macd_histogram",
+      "atr_14",
+      "atr_pct",
+      "bollinger_middle",
+      "bollinger_upper",
+      "bollinger_lower",
+      "bollinger_width",
+      "bollinger_percent_b",
+      "adx_14",
+      "minute_of_day",
+      "day_of_week",
+      "session_progress",
+      "distance_to_high_12",
+      "distance_to_low_12",
+      "rolling_range_12",
+      "rolling_support_12",
+      "rolling_resistance_12",
+      "distance_to_support_12",
+      "distance_to_resistance_12",
+      "distance_to_high_36",
+      "distance_to_low_36",
+      "rolling_range_36",
+      "rolling_support_36",
+      "rolling_resistance_36",
+      "distance_to_support_36",
+      "distance_to_resistance_36",
+      "higher_high",
+      "higher_low",
+      "lower_high",
+      "lower_low",
+      "structure_trend",
+      "bullish_bos",
+      "bearish_bos",
+      "bullish_choch",
+      "bearish_choch",
+      "liquidity_sweep_high",
+      "liquidity_sweep_low"
+    ]
+  },
+  "split": {
+    "train_rows": 8437,
+    "train_first": "2024-12-09T13:20:00+05:30",
+    "train_last": "2026-04-22T14:15:00+05:30",
+    "validation_rows": 1806,
+    "validation_first": "2026-04-22T14:30:00+05:30",
+    "validation_last": "2026-08-06T13:25:00+05:30",
+    "test_start_index": 10247,
+    "purged_rows_at_original_boundaries": 4
+  },
+  "feature_selection": {
+    "feature_counts": {
+      "original_75": 75,
+      "correlation_reduced": 44,
+      "top_30_gain": 30
+    },
+    "analysis": {
+      "correlation_method": "absolute Pearson correlation on training partition only",
+      "correlation_threshold": 0.95,
+      "correlated_pairs_removed": [
+        {
+          "feature_a": "atr_pct",
+          "feature_b": "atr_14",
+          "absolute_correlation": 0.9935967740183892,
+          "kept_by_training_importance": "atr_pct",
+          "removed": "atr_14"
+        },
+        {
+          "feature_a": "candle_range_pct",
+          "feature_b": "candle_range",
+          "absolute_correlation": 0.9962971382020873,
+          "kept_by_training_importance": "candle_range_pct",
+          "removed": "candle_range"
+        },
+        {
+          "feature_a": "candle_body",
+          "feature_b": "return_1",
+          "absolute_correlation": 0.9968469508753705,
+          "kept_by_training_importance": "candle_body",
+          "removed": "return_1"
+        },
+        {
+          "feature_a": "candle_body",
+          "feature_b": "candle_body_pct",
+          "absolute_correlation": 0.9989308187140219,
+          "kept_by_training_importance": "candle_body",
+          "removed": "candle_body_pct"
+        },
+        {
+          "feature_a": "distance_to_high_36",
+          "feature_b": "distance_to_resistance_36",
+          "absolute_correlation": 0.9999904851309247,
+          "kept_by_training_importance": "distance_to_high_36",
+          "removed": "distance_to_resistance_36"
+        },
+        {
+          "feature_a": "distance_to_resistance_12",
+          "feature_b": "distance_to_high_12",
+          "absolute_correlation": 0.9999963802388349,
+          "kept_by_training_importance": "distance_to_resistance_12",
+          "removed": "distance_to_high_12"
+        },
+        {
+          "feature_a": "close_to_ema_5",
+          "feature_b": "close_to_ema_9",
+          "absolute_correlation": 0.9603632672027733,
+          "kept_by_training_importance": "close_to_ema_5",
+          "removed": "close_to_ema_9"
+        },
+        {
+          "feature_a": "minute_of_day",
+          "feature_b": "session_progress",
+          "absolute_correlation": 0.9999999999999991,
+          "kept_by_training_importance": "minute_of_day",
+          "removed": "session_progress"
+        },
+        {
+          "feature_a": "macd_signal",
+          "feature_b": "macd",
+          "absolute_correlation": 0.9596701743624205,
+          "kept_by_training_importance": "macd_signal",
+          "removed": "macd"
+        },
+        {
+          "feature_a": "open",
+          "feature_b": "bollinger_upper",
+          "absolute_correlation": 0.9990900140662679,
+          "kept_by_training_importance": "open",
+          "removed": "bollinger_upper"
+        },
+        {
+          "feature_a": "distance_to_low_12",
+          "feature_b": "distance_to_support_12",
+          "absolute_correlation": 1.0,
+          "kept_by_training_importance": "distance_to_low_12",
+          "removed": "distance_to_support_12"
+        },
+        {
+          "feature_a": "return_3",
+          "feature_b": "roc_3",
+          "absolute_correlation": 1.0,
+          "kept_by_training_importance": "return_3",
+          "removed": "roc_3"
+        },
+        {
+          "feature_a": "open",
+          "feature_b": "high",
+          "absolute_correlation": 0.9999533708919042,
+          "kept_by_training_importance": "open",
+          "removed": "high"
+        },
+        {
+          "feature_a": "return_12",
+          "feature_b": "roc_12",
+          "absolute_correlation": 1.0,
+          "kept_by_training_importance": "return_12",
+          "removed": "roc_12"
+        },
+        {
+          "feature_a": "open",
+          "feature_b": "rolling_resistance_36",
+          "absolute_correlation": 0.9985311598398547,
+          "kept_by_training_importance": "open",
+          "removed": "rolling_resistance_36"
+        },
+        {
+          "feature_a": "open",
+          "feature_b": "ema_50",
+          "absolute_correlation": 0.9987736444350954,
+          "kept_by_training_importance": "open",
+          "removed": "ema_50"
+        },
+        {
+          "feature_a": "open",
+          "feature_b": "bollinger_lower",
+          "absolute_correlation": 0.9989268757104508,
+          "kept_by_training_importance": "open",
+          "removed": "bollinger_lower"
+        },
+        {
+          "feature_a": "open",
+          "feature_b": "low",
+          "absolute_correlation": 0.999947950767915,
+          "kept_by_training_importance": "open",
+          "removed": "low"
+        },
+        {
+          "feature_a": "open",
+          "feature_b": "close",
+          "absolute_correlation": 0.9999000448381538,
+          "kept_by_training_importance": "open",
+          "removed": "close"
+        },
+        {
+          "feature_a": "distance_to_low_36",
+          "feature_b": "distance_to_support_36",
+          "absolute_correlation": 1.0,
+          "kept_by_training_importance": "distance_to_low_36",
+          "removed": "distance_to_support_36"
+        },
+        {
+          "feature_a": "open",
+          "feature_b": "rolling_support_36",
+          "absolute_correlation": 0.9980283819739925,
+          "kept_by_training_importance": "open",
+          "removed": "rolling_support_36"
+        },
+        {
+          "feature_a": "open",
+          "feature_b": "bollinger_middle",
+          "absolute_correlation": 0.9994488702098631,
+          "kept_by_training_importance": "open",
+          "removed": "bollinger_middle"
+        },
+        {
+          "feature_a": "open",
+          "feature_b": "rolling_support_12",
+          "absolute_correlation": 0.9994726536634094,
+          "kept_by_training_importance": "open",
+          "removed": "rolling_support_12"
+        },
+        {
+          "feature_a": "open",
+          "feature_b": "ema_5",
+          "absolute_correlation": 0.9999524909614105,
+          "kept_by_training_importance": "open",
+          "removed": "ema_5"
+        },
+        {
+          "feature_a": "open",
+          "feature_b": "rolling_resistance_12",
+          "absolute_correlation": 0.999571753753268,
+          "kept_by_training_importance": "open",
+          "removed": "rolling_resistance_12"
+        },
+        {
+          "feature_a": "open",
+          "feature_b": "ema_20",
+          "absolute_correlation": 0.9996025029888923,
+          "kept_by_training_importance": "open",
+          "removed": "ema_20"
+        },
+        {
+          "feature_a": "return_6",
+          "feature_b": "roc_6",
+          "absolute_correlation": 1.0,
+          "kept_by_training_importance": "return_6",
+          "removed": "roc_6"
+        },
+        {
+          "feature_a": "lower_high",
+          "feature_b": "higher_high",
+          "absolute_correlation": 0.9957400312058159,
+          "kept_by_training_importance": "lower_high",
+          "removed": "higher_high"
+        },
+        {
+          "feature_a": "open",
+          "feature_b": "ema_9",
+          "absolute_correlation": 0.9998769436561599,
+          "kept_by_training_importance": "open",
+          "removed": "ema_9"
+        },
+        {
+          "feature_a": "is_bullish",
+          "feature_b": "is_bearish",
+          "absolute_correlation": 0.9943267507775062,
+          "kept_by_training_importance": "is_bullish",
+          "removed": "is_bearish"
+        },
+        {
+          "feature_a": "lower_low",
+          "feature_b": "higher_low",
+          "absolute_correlation": 0.9945531925224943,
+          "kept_by_training_importance": "lower_low",
+          "removed": "higher_low"
+        }
+      ],
+      "zero_gain_and_split_features": [
+        "bearish_choch",
+        "bullish_choch",
+        "higher_low",
+        "is_bearish",
+        "is_bullish"
+      ],
+      "top_20_by_gain": [
+        {
+          "feature": "atr_pct",
+          "gain": 3116.5398967266083
+        },
+        {
+          "feature": "atr_14",
+          "gain": 2473.8715493679047
+        },
+        {
+          "feature": "minute_of_day",
+          "gain": 1177.9612483978271
+        },
+        {
+          "feature": "previous_candle_return",
+          "gain": 1031.737161397934
+        },
+        {
+          "feature": "lower_wick",
+          "gain": 987.2735409736633
+        },
+        {
+          "feature": "rolling_range_36",
+          "gain": 944.2194738388062
+        },
+        {
+          "feature": "return_3",
+          "gain": 901.789628982544
+        },
+        {
+          "feature": "upper_wick",
+          "gain": 888.6433608531952
+        },
+        {
+          "feature": "candle_range_pct",
+          "gain": 867.7173998355865
+        },
+        {
+          "feature": "bollinger_width",
+          "gain": 832.3772437572479
+        },
+        {
+          "feature": "distance_to_low_12",
+          "gain": 827.7010486125946
+        },
+        {
+          "feature": "adx_14",
+          "gain": 816.0371091365814
+        },
+        {
+          "feature": "candle_range",
+          "gain": 673.3157856464386
+        },
+        {
+          "feature": "return_6",
+          "gain": 638.4648811817169
+        },
+        {
+          "feature": "macd_histogram",
+          "gain": 595.8882699012756
+        },
+        {
+          "feature": "rolling_range_12",
+          "gain": 594.5129783153534
+        },
+        {
+          "feature": "close_to_ema_5",
+          "gain": 549.3180003166199
+        },
+        {
+          "feature": "candle_body",
+          "gain": 534.6316533088684
+        },
+        {
+          "feature": "roc_24",
+          "gain": 493.46381998062134
+        },
+        {
+          "feature": "distance_to_low_36",
+          "gain": 479.17950987815857
+        }
+      ],
+      "top_20_by_split": [
+        {
+          "feature": "minute_of_day",
+          "split": 202
+        },
+        {
+          "feature": "previous_candle_return",
+          "split": 185
+        },
+        {
+          "feature": "lower_wick",
+          "split": 181
+        },
+        {
+          "feature": "atr_pct",
+          "split": 173
+        },
+        {
+          "feature": "return_3",
+          "split": 162
+        },
+        {
+          "feature": "atr_14",
+          "split": 156
+        },
+        {
+          "feature": "upper_wick",
+          "split": 153
+        },
+        {
+          "feature": "adx_14",
+          "split": 146
+        },
+        {
+          "feature": "distance_to_low_12",
+          "split": 140
+        },
+        {
+          "feature": "rolling_range_36",
+          "split": 135
+        },
+        {
+          "feature": "return_6",
+          "split": 120
+        },
+        {
+          "feature": "bollinger_width",
+          "split": 113
+        },
+        {
+          "feature": "macd_histogram",
+          "split": 109
+        },
+        {
+          "feature": "candle_range_pct",
+          "split": 103
+        },
+        {
+          "feature": "rolling_range_12",
+          "split": 103
+        },
+        {
+          "feature": "candle_body",
+          "split": 98
+        },
+        {
+          "feature": "close_to_ema_5",
+          "split": 93
+        },
+        {
+          "feature": "candle_range",
+          "split": 92
+        },
+        {
+          "feature": "roc_24",
+          "split": 92
+        },
+        {
+          "feature": "distance_to_low_36",
+          "split": 87
+        }
+      ],
+      "importance_ranking_source": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\models\\nifty_feature_importance.csv"
+    }
+  },
+  "validation_runs": [
+    {
+      "name": "baseline_original_75",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 46,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.36766334440753046,
+        "balanced_accuracy": 0.36760014276693304,
+        "macro_f1": 0.36610611338584054,
+        "weighted_f1": 0.36591967232935013,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.35676625659050965,
+            "recall": 0.32222222222222224,
+            "f1": 0.3386155129274395,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.3814229249011858,
+            "recall": 0.3397887323943662,
+            "f1": 0.35940409683426444,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.36662106703146374,
+            "recall": 0.4407894736842105,
+            "f1": 0.40029873039581776,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.08818078761718,
+        "multiclass_brier_score": 0.6600199225488731,
+        "confusion_matrix": [
+          [
+            203,
+            154,
+            273
+          ],
+          [
+            185,
+            193,
+            190
+          ],
+          [
+            181,
+            159,
+            268
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\experiments\\baseline_original_75"
+    },
+    {
+      "name": "correlation_reduced_features",
+      "target_threshold": 0.0002,
+      "feature_count": 44,
+      "best_iteration": 45,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3704318936877076,
+        "balanced_accuracy": 0.3700896166472519,
+        "macro_f1": 0.36732268460371115,
+        "weighted_f1": 0.3671988698863878,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.35611510791366907,
+            "recall": 0.3142857142857143,
+            "f1": 0.33389544688026984,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.39148936170212767,
+            "recall": 0.323943661971831,
+            "f1": 0.35452793834296725,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.367948717948718,
+            "recall": 0.4720394736842105,
+            "f1": 0.41354466858789624,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0900086197994738,
+        "multiclass_brier_score": 0.6612672433663389,
+        "confusion_matrix": [
+          [
+            198,
+            146,
+            286
+          ],
+          [
+            177,
+            184,
+            207
+          ],
+          [
+            181,
+            140,
+            287
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\experiments\\correlation_reduced_features"
+    },
+    {
+      "name": "top_30_gain_features",
+      "target_threshold": 0.0002,
+      "feature_count": 30,
+      "best_iteration": 32,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.36655592469545956,
+        "balanced_accuracy": 0.36632975239350335,
+        "macro_f1": 0.36461570708737745,
+        "weighted_f1": 0.36447746627466887,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.35130434782608694,
+            "recall": 0.32063492063492066,
+            "f1": 0.33526970954356844,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.3821138211382114,
+            "recall": 0.33098591549295775,
+            "f1": 0.35471698113207545,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.3680649526387009,
+            "recall": 0.4473684210526316,
+            "f1": 0.4038604305864885,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0892501750335606,
+        "multiclass_brier_score": 0.6606796941725056,
+        "confusion_matrix": [
+          [
+            202,
+            153,
+            275
+          ],
+          [
+            188,
+            188,
+            192
+          ],
+          [
+            185,
+            151,
+            272
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\experiments\\top_30_gain_features"
+    },
+    {
+      "name": "hyperparameter_01",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 33,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3610188261351052,
+        "balanced_accuracy": 0.36134602449002,
+        "macro_f1": 0.35814024699675473,
+        "weighted_f1": 0.3576497383684406,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.34535104364326374,
+            "recall": 0.28888888888888886,
+            "f1": 0.3146067415730337,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.37896825396825395,
+            "recall": 0.3362676056338028,
+            "f1": 0.35634328358208955,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.36,
+            "recall": 0.4588815789473684,
+            "f1": 0.403470715835141,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0896855516732795,
+        "multiclass_brier_score": 0.6609351031203203,
+        "confusion_matrix": [
+          [
+            182,
+            156,
+            292
+          ],
+          [
+            173,
+            191,
+            204
+          ],
+          [
+            172,
+            157,
+            279
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\experiments\\hyperparameter_01"
+    },
+    {
+      "name": "hyperparameter_02",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 44,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3654485049833887,
+        "balanced_accuracy": 0.3654444944520927,
+        "macro_f1": 0.3630435579403754,
+        "weighted_f1": 0.36289742528534485,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.35911602209944754,
+            "recall": 0.30952380952380953,
+            "f1": 0.33248081841432225,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.37328094302554027,
+            "recall": 0.3345070422535211,
+            "f1": 0.3528319405756732,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.3647214854111406,
+            "recall": 0.45230263157894735,
+            "f1": 0.40381791483113066,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0887218558130558,
+        "multiclass_brier_score": 0.6603356216850457,
+        "confusion_matrix": [
+          [
+            195,
+            163,
+            272
+          ],
+          [
+            171,
+            190,
+            207
+          ],
+          [
+            177,
+            156,
+            275
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\experiments\\hyperparameter_02"
+    },
+    {
+      "name": "hyperparameter_03",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 33,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.37209302325581395,
+        "balanced_accuracy": 0.3714653662717043,
+        "macro_f1": 0.3690899193972104,
+        "weighted_f1": 0.3691669775893405,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.35334476843910806,
+            "recall": 0.326984126984127,
+            "f1": 0.3396537510305029,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.38675213675213677,
+            "recall": 0.31866197183098594,
+            "f1": 0.34942084942084944,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.37748344370860926,
+            "recall": 0.46875,
+            "f1": 0.4181951577402788,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.089209793143392,
+        "multiclass_brier_score": 0.660648889315492,
+        "confusion_matrix": [
+          [
+            206,
+            145,
+            279
+          ],
+          [
+            196,
+            181,
+            191
+          ],
+          [
+            181,
+            142,
+            285
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\experiments\\hyperparameter_03"
+    },
+    {
+      "name": "hyperparameter_04",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 88,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3687707641196013,
+        "balanced_accuracy": 0.36881246053317956,
+        "macro_f1": 0.3676287184174596,
+        "weighted_f1": 0.3672516883186223,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.3542757417102967,
+            "recall": 0.32222222222222224,
+            "f1": 0.33748960931005817,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.39436619718309857,
+            "recall": 0.34507042253521125,
+            "f1": 0.36807511737089205,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.36277173913043476,
+            "recall": 0.43914473684210525,
+            "f1": 0.39732142857142855,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0897518864344236,
+        "multiclass_brier_score": 0.6612214336503428,
+        "confusion_matrix": [
+          [
+            203,
+            146,
+            281
+          ],
+          [
+            184,
+            196,
+            188
+          ],
+          [
+            186,
+            155,
+            267
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\experiments\\hyperparameter_04"
+    },
+    {
+      "name": "hyperparameter_05",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 26,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.37209302325581395,
+        "balanced_accuracy": 0.37198706370778273,
+        "macro_f1": 0.37083046604055686,
+        "weighted_f1": 0.3706848657790899,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.36925795053003535,
+            "recall": 0.33174603174603173,
+            "f1": 0.3494983277591973,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.3888888888888889,
+            "recall": 0.34507042253521125,
+            "f1": 0.3656716417910448,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.36277173913043476,
+            "recall": 0.43914473684210525,
+            "f1": 0.39732142857142855,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0906872922121202,
+        "multiclass_brier_score": 0.6614534052700424,
+        "confusion_matrix": [
+          [
+            209,
+            149,
+            272
+          ],
+          [
+            175,
+            196,
+            197
+          ],
+          [
+            182,
+            159,
+            267
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\experiments\\hyperparameter_05"
+    },
+    {
+      "name": "class_weight_default_weights",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 63,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3687707641196013,
+        "balanced_accuracy": 0.3697192904012771,
+        "macro_f1": 0.36854311303738635,
+        "weighted_f1": 0.36781034523107947,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.35714285714285715,
+            "recall": 0.31746031746031744,
+            "f1": 0.33613445378151263,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.38380281690140844,
+            "recall": 0.38380281690140844,
+            "f1": 0.38380281690140844,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.36578171091445427,
+            "recall": 0.40789473684210525,
+            "f1": 0.3856920684292379,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0882591011529954,
+        "multiclass_brier_score": 0.660075004980091,
+        "confusion_matrix": [
+          [
+            200,
+            174,
+            256
+          ],
+          [
+            176,
+            218,
+            174
+          ],
+          [
+            184,
+            176,
+            248
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\experiments\\class_weight_default_weights"
+    },
+    {
+      "name": "class_weight_down_weighted",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 44,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3815060908084164,
+        "balanced_accuracy": 0.3775082267484047,
+        "macro_f1": 0.3692267079116913,
+        "weighted_f1": 0.37085978630932065,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.36635706914344685,
+            "recall": 0.5634920634920635,
+            "f1": 0.4440275171982489,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.38461538461538464,
+            "recall": 0.2992957746478873,
+            "f1": 0.33663366336633666,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.4151898734177215,
+            "recall": 0.26973684210526316,
+            "f1": 0.3270189431704885,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0887220797897497,
+        "multiclass_brier_score": 0.6604002285998086,
+        "confusion_matrix": [
+          [
+            355,
+            135,
+            140
+          ],
+          [
+            307,
+            170,
+            91
+          ],
+          [
+            307,
+            137,
+            164
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\experiments\\class_weight_down_weighted"
+    },
+    {
+      "name": "threshold_3bps",
+      "target_threshold": 0.0003,
+      "feature_count": 75,
+      "best_iteration": 53,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2166,
+          "percentage": 25.67263245229347
+        },
+        "SIDEWAYS": {
+          "count": 4095,
+          "percentage": 48.536209553158706
+        },
+        "UP": {
+          "count": 2176,
+          "percentage": 25.791157994547824
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 508,
+          "percentage": 28.12846068660022
+        },
+        "SIDEWAYS": {
+          "count": 797,
+          "percentage": 44.13067552602436
+        },
+        "UP": {
+          "count": 501,
+          "percentage": 27.740863787375414
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3903654485049834,
+        "balanced_accuracy": 0.38543873074776686,
+        "macro_f1": 0.3800919296975236,
+        "weighted_f1": 0.39470774645328993,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.2979591836734694,
+            "recall": 0.2874015748031496,
+            "f1": 0.2925851703406814,
+            "support": 508
+          },
+          "SIDEWAYS": {
+            "precision": 0.5405844155844156,
+            "recall": 0.4178168130489335,
+            "f1": 0.4713375796178344,
+            "support": 797
+          },
+          "UP": {
+            "precision": 0.32285714285714284,
+            "recall": 0.45109780439121755,
+            "f1": 0.37635303913405493,
+            "support": 501
+          }
+        },
+        "multiclass_log_loss": 1.0879745733934312,
+        "multiclass_brier_score": 0.6579682166632794,
+        "confusion_matrix": [
+          [
+            146,
+            144,
+            218
+          ],
+          [
+            208,
+            333,
+            256
+          ],
+          [
+            136,
+            139,
+            226
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\experiments\\threshold_3bps"
+    },
+    {
+      "name": "threshold_5bps",
+      "target_threshold": 0.0005,
+      "feature_count": 75,
+      "best_iteration": 819,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 1310,
+          "percentage": 15.526846035320611
+        },
+        "SIDEWAYS": {
+          "count": 5779,
+          "percentage": 68.49591086879222
+        },
+        "UP": {
+          "count": 1348,
+          "percentage": 15.977243095887165
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 327,
+          "percentage": 18.106312292358805
+        },
+        "SIDEWAYS": {
+          "count": 1178,
+          "percentage": 65.22702104097453
+        },
+        "UP": {
+          "count": 301,
+          "percentage": 16.666666666666668
+        }
+      },
+      "metrics": {
+        "accuracy": 0.5609080841638981,
+        "balanced_accuracy": 0.3888041317772362,
+        "macro_f1": 0.3883484832288408,
+        "weighted_f1": 0.5510814531874625,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.22529644268774704,
+            "recall": 0.1743119266055046,
+            "f1": 0.19655172413793104,
+            "support": 327
+          },
+          "SIDEWAYS": {
+            "precision": 0.7098070739549839,
+            "recall": 0.7495755517826825,
+            "f1": 0.7291494632535095,
+            "support": 1178
+          },
+          "UP": {
+            "precision": 0.23624595469255663,
+            "recall": 0.2425249169435216,
+            "f1": 0.23934426229508196,
+            "support": 301
+          }
+        },
+        "multiclass_log_loss": 0.9682196989335545,
+        "multiclass_brier_score": 0.565816179301344,
+        "confusion_matrix": [
+          [
+            57,
+            184,
+            86
+          ],
+          [
+            145,
+            883,
+            150
+          ],
+          [
+            51,
+            177,
+            73
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\experiments\\threshold_5bps"
+    }
+  ],
+  "threshold_sensitivity": [
+    {
+      "threshold_bps": 3,
+      "dataset_path": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\threshold_datasets\\sideways_3bps.csv",
+      "samples": 12055,
+      "class_distribution": {
+        "DOWN": {
+          "count": 3114,
+          "percentage": 25.83160514309415
+        },
+        "SIDEWAYS": {
+          "count": 5786,
+          "percentage": 47.99668187474077
+        },
+        "UP": {
+          "count": 3155,
+          "percentage": 26.171712982165076
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3903654485049834,
+        "balanced_accuracy": 0.38543873074776686,
+        "macro_f1": 0.3800919296975236,
+        "weighted_f1": 0.39470774645328993,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.2979591836734694,
+            "recall": 0.2874015748031496,
+            "f1": 0.2925851703406814,
+            "support": 508
+          },
+          "SIDEWAYS": {
+            "precision": 0.5405844155844156,
+            "recall": 0.4178168130489335,
+            "f1": 0.4713375796178344,
+            "support": 797
+          },
+          "UP": {
+            "precision": 0.32285714285714284,
+            "recall": 0.45109780439121755,
+            "f1": 0.37635303913405493,
+            "support": 501
+          }
+        },
+        "multiclass_log_loss": 1.0879745733934312,
+        "multiclass_brier_score": 0.6579682166632794,
+        "confusion_matrix": [
+          [
+            146,
+            144,
+            218
+          ],
+          [
+            208,
+            333,
+            256
+          ],
+          [
+            136,
+            139,
+            226
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\experiments\\threshold_3bps"
+    },
+    {
+      "threshold_bps": 5,
+      "dataset_path": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\threshold_datasets\\sideways_5bps.csv",
+      "samples": 12055,
+      "class_distribution": {
+        "DOWN": {
+          "count": 1883,
+          "percentage": 15.620074657818332
+        },
+        "SIDEWAYS": {
+          "count": 8239,
+          "percentage": 68.34508502695977
+        },
+        "UP": {
+          "count": 1933,
+          "percentage": 16.0348403152219
+        }
+      },
+      "metrics": {
+        "accuracy": 0.5609080841638981,
+        "balanced_accuracy": 0.3888041317772362,
+        "macro_f1": 0.3883484832288408,
+        "weighted_f1": 0.5510814531874625,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.22529644268774704,
+            "recall": 0.1743119266055046,
+            "f1": 0.19655172413793104,
+            "support": 327
+          },
+          "SIDEWAYS": {
+            "precision": 0.7098070739549839,
+            "recall": 0.7495755517826825,
+            "f1": 0.7291494632535095,
+            "support": 1178
+          },
+          "UP": {
+            "precision": 0.23624595469255663,
+            "recall": 0.2425249169435216,
+            "f1": 0.23934426229508196,
+            "support": 301
+          }
+        },
+        "multiclass_log_loss": 0.9682196989335545,
+        "multiclass_brier_score": 0.565816179301344,
+        "confusion_matrix": [
+          [
+            57,
+            184,
+            86
+          ],
+          [
+            145,
+            883,
+            150
+          ],
+          [
+            51,
+            177,
+            73
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124909\\experiments\\threshold_5bps"
+    }
+  ],
+  "walk_forward": {
+    "baseline_original_75": {
+      "folds": [
+        {
+          "fold": 1,
+          "train_rows": 6026,
+          "validation_rows": 962,
+          "train_first": "2024-12-09T13:20:00+05:30",
+          "train_last": "2025-11-28T13:20:00+05:30",
+          "validation_first": "2025-11-28T13:35:00+05:30",
+          "validation_last": "2026-01-23T14:30:00+05:30",
+          "best_iteration": 57,
+          "metrics": {
+            "accuracy": 0.39501039501039503,
+            "balanced_accuracy": 0.3833587298004026,
+            "macro_f1": 0.383127223240222,
+            "weighted_f1": 0.39393921123990044,
+            "class_metrics": {
+              "DOWN": {
+                "precision": 0.3400673400673401,
+                "recall": 0.3482758620689655,
+                "f1": 0.3441226575809199,
+                "support": 290
+              },
+              "SIDEWAYS": {
+                "precision": 0.47512437810945274,
+                "recall": 0.4897435897435897,
+                "f1": 0.4823232323232323,
+                "support": 390
+              },
+              "UP": {
+                "precision": 0.33460076045627374,
+                "recall": 0.3120567375886525,
+                "f1": 0.3229357798165138,
+                "support": 282
+              }
+            },
+            "multiclass_log_loss": 1.0811208358154711,
+            "multiclass_brier_score": 0.6547301511362893,
+            "confusion_matrix": [
+              [
+                101,
+                104,
+                85
+              ],
+              [
+                109,
+                191,
+                90
+              ],
+              [
+                87,
+                107,
+                88
+              ]
+            ],
+            "class_labels": [
+              "DOWN",
+              "SIDEWAYS",
+              "UP"
+            ]
+          }
+        },
+        {
+          "fold": 2,
+          "train_rows": 6990,
+          "validation_rows": 963,
+          "train_first": "2024-12-09T13:20:00+05:30",
+          "train_last": "2026-01-23T14:30:00+05:30",
+          "validation_first": "2026-01-23T14:45:00+05:30",
+          "validation_last": "2026-03-20T13:40:00+05:30",
+          "best_iteration": 103,
+          "metrics": {
+            "accuracy": 0.4143302180685358,
+            "balanced_accuracy": 0.39008436563840987,
+            "macro_f1": 0.3909993499444336,
+            "weighted_f1": 0.4060193868392614,
+            "class_metrics": {
+              "DOWN": {
+                "precision": 0.3875598086124402,
+                "recall": 0.45251396648044695,
+                "f1": 0.4175257731958763,
+                "support": 358
+              },
+              "SIDEWAYS": {
+                "precision": 0.4112903225806452,
+                "recall": 0.2217391304347826,
+                "f1": 0.288135593220339,
+                "support": 230
+              },
+              "UP": {
+                "precision": 0.4418052256532066,
+                "recall": 0.496,
+                "f1": 0.46733668341708545,
+                "support": 375
+              }
+            },
+            "multiclass_log_loss": 1.0563550918779514,
+            "multiclass_brier_score": 0.639645126719337,
+            "confusion_matrix": [
+              [
+                162,
+                40,
+                156
+              ],
+              [
+                100,
+                51,
+                79
+              ],
+              [
+                156,
+                33,
+                186
+              ]
+            ],
+            "class_labels": [
+              "DOWN",
+              "SIDEWAYS",
+              "UP"
+            ]
+          }
+        },
+        {
+          "fold": 3,
+          "train_rows": 7955,
+          "validation_rows": 962,
+          "train_first": "2024-12-09T13:20:00+05:30",
+          "train_last": "2026-03-20T13:40:00+05:30",
+          "validation_first": "2026-03-20T13:55:00+05:30",
+          "validation_last": "2026-05-20T14:50:00+05:30",
+          "best_iteration": 53,
+          "metrics": {
+            "accuracy": 0.3908523908523909,
+            "balanced_accuracy": 0.35762993656640063,
+            "macro_f1": 0.3346360153256705,
+            "weighted_f1": 0.35757760412932826,
+            "class_metrics": {
+              "DOWN": {
+                "precision": 0.37202380952380953,
+                "recall": 0.3472222222222222,
+                "f1": 0.35919540229885055,
+                "support": 360
+              },
+              "SIDEWAYS": {
+                "precision": 0.38333333333333336,
+                "recall": 0.09583333333333334,
+                "f1": 0.15333333333333332,
+                "support": 240
+              },
+              "UP": {
+                "precision": 0.4028268551236749,
+                "recall": 0.6298342541436464,
+                "f1": 0.49137931034482757,
+                "support": 362
+              }
+            },
+            "multiclass_log_loss": 1.0721524248183985,
+            "multiclass_brier_score": 0.6502578918407403,
+            "confusion_matrix": [
+              [
+                125,
+                17,
+                218
+              ],
+              [
+                97,
+                23,
+                120
+              ],
+              [
+                114,
+                20,
+                228
+              ]
+            ],
+            "class_labels": [
+              "DOWN",
+              "SIDEWAYS",
+              "UP"
+            ]
+          }
+        },
+        {
+          "fold": 4,
+          "train_rows": 8919,
+          "validation_rows": 963,
+          "train_first": "2024-12-09T13:20:00+05:30",
+          "train_last": "2026-05-20T14:50:00+05:30",
+          "validation_first": "2026-05-20T15:05:00+05:30",
+          "validation_last": "2026-07-16T14:00:00+05:30",
+          "best_iteration": 28,
+          "metrics": {
+            "accuracy": 0.3572170301142264,
+            "balanced_accuracy": 0.35705126510591567,
+            "macro_f1": 0.35716772614847253,
+            "weighted_f1": 0.3570051233288656,
+            "class_metrics": {
+              "DOWN": {
+                "precision": 0.3395638629283489,
+                "recall": 0.331306990881459,
+                "f1": 0.3353846153846154,
+                "support": 329
+              },
+              "SIDEWAYS": {
+                "precision": 0.37543859649122807,
+                "recall": 0.3543046357615894,
+                "f1": 0.3645655877342419,
+                "support": 302
+              },
+              "UP": {
+                "precision": 0.3585434173669468,
+                "recall": 0.3855421686746988,
+                "f1": 0.37155297532656023,
+                "support": 332
+              }
+            },
+            "multiclass_log_loss": 1.0912971004360679,
+            "multiclass_brier_score": 0.661888631952717,
+            "confusion_matrix": [
+              [
+                109,
+                88,
+                132
+              ],
+              [
+                98,
+                107,
+                97
+              ],
+              [
+                114,
+                90,
+                128
+              ]
+            ],
+            "class_labels": [
+              "DOWN",
+              "SIDEWAYS",
+              "UP"
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "accuracy": {
+          "mean": 0.38935250851138703,
+          "standard_deviation": 0.02055988979304225,
+          "worst_fold": 0.3572170301142264
+        },
+        "balanced_accuracy": {
+          "mean": 0.3720310742777822,
+          "standard_deviation": 0.014883082331951427,
+          "worst_fold": 0.35705126510591567
+        },
+        "macro_f1": {
+          "mean": 0.36648257866469963,
+          "standard_deviation": 0.022243461628836638,
+          "worst_fold": 0.3346360153256705
+        },
+        "weighted_f1": {
+          "mean": 0.37863533138433897,
+          "standard_deviation": 0.021768032808807132,
+          "worst_fold": 0.3570051233288656
+        },
+        "multiclass_log_loss": {
+          "mean": 1.075231363236972,
+          "standard_deviation": 0.012831477713109034,
+          "worst_fold": 1.0912971004360679
+        },
+        "multiclass_brier_score": {
+          "mean": 0.651630450412271,
+          "standard_deviation": 0.008067997492437516,
+          "worst_fold": 0.639645126719337
+        }
+      }
+    },
+    "hyperparameter_05": {
+      "folds": [
+        {
+          "fold": 1,
+          "train_rows": 6026,
+          "validation_rows": 962,
+          "train_first": "2024-12-09T13:20:00+05:30",
+          "train_last": "2025-11-28T13:20:00+05:30",
+          "validation_first": "2025-11-28T13:35:00+05:30",
+          "validation_last": "2026-01-23T14:30:00+05:30",
+          "best_iteration": 37,
+          "metrics": {
+            "accuracy": 0.3991683991683992,
+            "balanced_accuracy": 0.3889384276765055,
+            "macro_f1": 0.3889661104026205,
+            "weighted_f1": 0.3982051975244529,
+            "class_metrics": {
+              "DOWN": {
+                "precision": 0.3387096774193548,
+                "recall": 0.3620689655172414,
+                "f1": 0.35,
+                "support": 290
+              },
+              "SIDEWAYS": {
+                "precision": 0.4665012406947891,
+                "recall": 0.48205128205128206,
+                "f1": 0.47414880201765447,
+                "support": 390
+              },
+              "UP": {
+                "precision": 0.3654618473895582,
+                "recall": 0.32269503546099293,
+                "f1": 0.3427495291902072,
+                "support": 282
+              }
+            },
+            "multiclass_log_loss": 1.0797851038516904,
+            "multiclass_brier_score": 0.6534545298475758,
+            "confusion_matrix": [
+              [
+                105,
+                113,
+                72
+              ],
+              [
+                116,
+                188,
+                86
+              ],
+              [
+                89,
+                102,
+                91
+              ]
+            ],
+            "class_labels": [
+              "DOWN",
+              "SIDEWAYS",
+              "UP"
+            ]
+          }
+        },
+        {
+          "fold": 2,
+          "train_rows": 6990,
+          "validation_rows": 963,
+          "train_first": "2024-12-09T13:20:00+05:30",
+          "train_last": "2026-01-23T14:30:00+05:30",
+          "validation_first": "2026-01-23T14:45:00+05:30",
+          "validation_last": "2026-03-20T13:40:00+05:30",
+          "best_iteration": 57,
+          "metrics": {
+            "accuracy": 0.4164070612668744,
+            "balanced_accuracy": 0.3885420343831809,
+            "macro_f1": 0.38741895196973913,
+            "weighted_f1": 0.4050211099022937,
+            "class_metrics": {
+              "DOWN": {
+                "precision": 0.38443396226415094,
+                "recall": 0.4553072625698324,
+                "f1": 0.41687979539641945,
+                "support": 358
+              },
+              "SIDEWAYS": {
+                "precision": 0.4205607476635514,
+                "recall": 0.1956521739130435,
+                "f1": 0.26706231454005935,
+                "support": 230
+              },
+              "UP": {
+                "precision": 0.44675925925925924,
+                "recall": 0.5146666666666667,
+                "f1": 0.47831474597273854,
+                "support": 375
+              }
+            },
+            "multiclass_log_loss": 1.0620542155931296,
+            "multiclass_brier_score": 0.6438863456010425,
+            "confusion_matrix": [
+              [
+                163,
+                33,
+                162
+              ],
+              [
+                108,
+                45,
+                77
+              ],
+              [
+                153,
+                29,
+                193
+              ]
+            ],
+            "class_labels": [
+              "DOWN",
+              "SIDEWAYS",
+              "UP"
+            ]
+          }
+        },
+        {
+          "fold": 3,
+          "train_rows": 7955,
+          "validation_rows": 962,
+          "train_first": "2024-12-09T13:20:00+05:30",
+          "train_last": "2026-03-20T13:40:00+05:30",
+          "validation_first": "2026-03-20T13:55:00+05:30",
+          "validation_last": "2026-05-20T14:50:00+05:30",
+          "best_iteration": 56,
+          "metrics": {
+            "accuracy": 0.3908523908523909,
+            "balanced_accuracy": 0.3566937794147739,
+            "macro_f1": 0.3316316219329451,
+            "weighted_f1": 0.35592497155037833,
+            "class_metrics": {
+              "DOWN": {
+                "precision": 0.3834355828220859,
+                "recall": 0.3472222222222222,
+                "f1": 0.36443148688046645,
+                "support": 360
+              },
+              "SIDEWAYS": {
+                "precision": 0.3442622950819672,
+                "recall": 0.0875,
+                "f1": 0.13953488372093023,
+                "support": 240
+              },
+              "UP": {
+                "precision": 0.4,
+                "recall": 0.6353591160220995,
+                "f1": 0.49092849519743864,
+                "support": 362
+              }
+            },
+            "multiclass_log_loss": 1.074392219936989,
+            "multiclass_brier_score": 0.6522321904462852,
+            "confusion_matrix": [
+              [
+                125,
+                17,
+                218
+              ],
+              [
+                92,
+                21,
+                127
+              ],
+              [
+                109,
+                23,
+                230
+              ]
+            ],
+            "class_labels": [
+              "DOWN",
+              "SIDEWAYS",
+              "UP"
+            ]
+          }
+        },
+        {
+          "fold": 4,
+          "train_rows": 8919,
+          "validation_rows": 963,
+          "train_first": "2024-12-09T13:20:00+05:30",
+          "train_last": "2026-05-20T14:50:00+05:30",
+          "validation_first": "2026-05-20T15:05:00+05:30",
+          "validation_last": "2026-07-16T14:00:00+05:30",
+          "best_iteration": 12,
+          "metrics": {
+            "accuracy": 0.3790238836967809,
+            "balanced_accuracy": 0.3785721399658903,
+            "macro_f1": 0.37874521693538465,
+            "weighted_f1": 0.37892826326799744,
+            "class_metrics": {
+              "DOWN": {
+                "precision": 0.3803680981595092,
+                "recall": 0.3768996960486322,
+                "f1": 0.3786259541984733,
+                "support": 329
+              },
+              "SIDEWAYS": {
+                "precision": 0.3819444444444444,
+                "recall": 0.36423841059602646,
+                "f1": 0.3728813559322034,
+                "support": 302
+              },
+              "UP": {
+                "precision": 0.3753581661891118,
+                "recall": 0.39457831325301207,
+                "f1": 0.38472834067547723,
+                "support": 332
+              }
+            },
+            "multiclass_log_loss": 1.0907395781505225,
+            "multiclass_brier_score": 0.661376754886065,
+            "confusion_matrix": [
+              [
+                124,
+                80,
+                125
+              ],
+              [
+                99,
+                110,
+                93
+              ],
+              [
+                103,
+                98,
+                131
+              ]
+            ],
+            "class_labels": [
+              "DOWN",
+              "SIDEWAYS",
+              "UP"
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "accuracy": {
+          "mean": 0.39636293374611137,
+          "standard_deviation": 0.01360740996572255,
+          "worst_fold": 0.3790238836967809
+        },
+        "balanced_accuracy": {
+          "mean": 0.3781865953600877,
+          "standard_deviation": 0.013085553077951704,
+          "worst_fold": 0.3566937794147739
+        },
+        "macro_f1": {
+          "mean": 0.37169047531017235,
+          "standard_deviation": 0.023453750548551176,
+          "worst_fold": 0.3316316219329451
+        },
+        "weighted_f1": {
+          "mean": 0.3845198855612806,
+          "standard_deviation": 0.019082212333555098,
+          "worst_fold": 0.35592497155037833
+        },
+        "multiclass_log_loss": {
+          "mean": 1.0767427793830828,
+          "standard_deviation": 0.010325274207371359,
+          "worst_fold": 1.0907395781505225
+        },
+        "multiclass_brier_score": {
+          "mean": 0.6527374551952421,
+          "standard_deviation": 0.0061997808170922795,
+          "worst_fold": 0.6438863456010425
+        }
+      }
+    },
+    "class_weight_down_weighted": {
+      "folds": [
+        {
+          "fold": 1,
+          "train_rows": 6026,
+          "validation_rows": 962,
+          "train_first": "2024-12-09T13:20:00+05:30",
+          "train_last": "2025-11-28T13:20:00+05:30",
+          "validation_first": "2025-11-28T13:35:00+05:30",
+          "validation_last": "2026-01-23T14:30:00+05:30",
+          "best_iteration": 38,
+          "metrics": {
+            "accuracy": 0.3991683991683992,
+            "balanced_accuracy": 0.3854406130268199,
+            "macro_f1": 0.37137547075786914,
+            "weighted_f1": 0.3838415482779868,
+            "class_metrics": {
+              "DOWN": {
+                "precision": 0.3380952380952381,
+                "recall": 0.4896551724137931,
+                "f1": 0.4,
+                "support": 290
+              },
+              "SIDEWAYS": {
+                "precision": 0.46208530805687204,
+                "recall": 0.5,
+                "f1": 0.4802955665024631,
+                "support": 390
+              },
+              "UP": {
+                "precision": 0.39166666666666666,
+                "recall": 0.16666666666666666,
+                "f1": 0.23383084577114427,
+                "support": 282
+              }
+            },
+            "multiclass_log_loss": 1.081695590305831,
+            "multiclass_brier_score": 0.6550133407210643,
+            "confusion_matrix": [
+              [
+                142,
+                116,
+                32
+              ],
+              [
+                154,
+                195,
+                41
+              ],
+              [
+                124,
+                111,
+                47
+              ]
+            ],
+            "class_labels": [
+              "DOWN",
+              "SIDEWAYS",
+              "UP"
+            ]
+          }
+        },
+        {
+          "fold": 2,
+          "train_rows": 6990,
+          "validation_rows": 963,
+          "train_first": "2024-12-09T13:20:00+05:30",
+          "train_last": "2026-01-23T14:30:00+05:30",
+          "validation_first": "2026-01-23T14:45:00+05:30",
+          "validation_last": "2026-03-20T13:40:00+05:30",
+          "best_iteration": 101,
+          "metrics": {
+            "accuracy": 0.4122533748701973,
+            "balanced_accuracy": 0.3954605565001484,
+            "macro_f1": 0.3916698107748991,
+            "weighted_f1": 0.4013603843031542,
+            "class_metrics": {
+              "DOWN": {
+                "precision": 0.3875685557586837,
+                "recall": 0.5921787709497207,
+                "f1": 0.4685082872928177,
+                "support": 358
+              },
+              "SIDEWAYS": {
+                "precision": 0.40816326530612246,
+                "recall": 0.2608695652173913,
+                "f1": 0.3183023872679045,
+                "support": 230
+              },
+              "UP": {
+                "precision": 0.4646840148698885,
+                "recall": 0.3333333333333333,
+                "f1": 0.38819875776397517,
+                "support": 375
+              }
+            },
+            "multiclass_log_loss": 1.0666465310764344,
+            "multiclass_brier_score": 0.6462779983048536,
+            "confusion_matrix": [
+              [
+                212,
+                50,
+                96
+              ],
+              [
+                122,
+                60,
+                48
+              ],
+              [
+                213,
+                37,
+                125
+              ]
+            ],
+            "class_labels": [
+              "DOWN",
+              "SIDEWAYS",
+              "UP"
+            ]
+          }
+        },
+        {
+          "fold": 3,
+          "train_rows": 7955,
+          "validation_rows": 962,
+          "train_first": "2024-12-09T13:20:00+05:30",
+          "train_last": "2026-03-20T13:40:00+05:30",
+          "validation_first": "2026-03-20T13:55:00+05:30",
+          "validation_last": "2026-05-20T14:50:00+05:30",
+          "best_iteration": 54,
+          "metrics": {
+            "accuracy": 0.40540540540540543,
+            "balanced_accuracy": 0.3691861059954982,
+            "macro_f1": 0.3422814298453281,
+            "weighted_f1": 0.36859961932966934,
+            "class_metrics": {
+              "DOWN": {
+                "precision": 0.39182282793867124,
+                "recall": 0.6388888888888888,
+                "f1": 0.4857444561774023,
+                "support": 360
+              },
+              "SIDEWAYS": {
+                "precision": 0.40425531914893614,
+                "recall": 0.07916666666666666,
+                "f1": 0.13240418118466898,
+                "support": 240
+              },
+              "UP": {
+                "precision": 0.4298780487804878,
+                "recall": 0.38950276243093923,
+                "f1": 0.40869565217391307,
+                "support": 362
+              }
+            },
+            "multiclass_log_loss": 1.072354351953442,
+            "multiclass_brier_score": 0.6502813845998309,
+            "confusion_matrix": [
+              [
+                230,
+                13,
+                117
+              ],
+              [
+                151,
+                19,
+                70
+              ],
+              [
+                206,
+                15,
+                141
+              ]
+            ],
+            "class_labels": [
+              "DOWN",
+              "SIDEWAYS",
+              "UP"
+            ]
+          }
+        },
+        {
+          "fold": 4,
+          "train_rows": 8919,
+          "validation_rows": 963,
+          "train_first": "2024-12-09T13:20:00+05:30",
+          "train_last": "2026-05-20T14:50:00+05:30",
+          "validation_first": "2026-05-20T15:05:00+05:30",
+          "validation_last": "2026-07-16T14:00:00+05:30",
+          "best_iteration": 35,
+          "metrics": {
+            "accuracy": 0.38317757009345793,
+            "balanced_accuracy": 0.3813991245482746,
+            "macro_f1": 0.36039546432567304,
+            "weighted_f1": 0.36081746139564597,
+            "class_metrics": {
+              "DOWN": {
+                "precision": 0.363013698630137,
+                "recall": 0.6443768996960486,
+                "f1": 0.4644030668127054,
+                "support": 329
+              },
+              "SIDEWAYS": {
+                "precision": 0.38626609442060084,
+                "recall": 0.2980132450331126,
+                "f1": 0.3364485981308411,
+                "support": 302
+              },
+              "UP": {
+                "precision": 0.4589041095890411,
+                "recall": 0.20180722891566266,
+                "f1": 0.2803347280334728,
+                "support": 332
+              }
+            },
+            "multiclass_log_loss": 1.0936709063346746,
+            "multiclass_brier_score": 0.6635437879906474,
+            "confusion_matrix": [
+              [
+                212,
+                73,
+                44
+              ],
+              [
+                177,
+                90,
+                35
+              ],
+              [
+                195,
+                70,
+                67
+              ]
+            ],
+            "class_labels": [
+              "DOWN",
+              "SIDEWAYS",
+              "UP"
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "accuracy": {
+          "mean": 0.40000118738436496,
+          "standard_deviation": 0.010759290236471023,
+          "worst_fold": 0.38317757009345793
+        },
+        "balanced_accuracy": {
+          "mean": 0.3828716000176853,
+          "standard_deviation": 0.009414650601559606,
+          "worst_fold": 0.3691861059954982
+        },
+        "macro_f1": {
+          "mean": 0.3664305439259423,
+          "standard_deviation": 0.017896052561291724,
+          "worst_fold": 0.3422814298453281
+        },
+        "weighted_f1": {
+          "mean": 0.37865475332661414,
+          "standard_deviation": 0.015505831346927975,
+          "worst_fold": 0.36081746139564597
+        },
+        "multiclass_log_loss": {
+          "mean": 1.0785918449175955,
+          "standard_deviation": 0.010229958087606418,
+          "worst_fold": 1.0936709063346746
+        },
+        "multiclass_brier_score": {
+          "mean": 0.653779127904099,
+          "standard_deviation": 0.006429872109354537,
+          "worst_fold": 0.6462779983048536
+        }
+      }
+    }
+  },
+  "probability_calibration": {
+    "calibration_rows": 1204,
+    "calibration_first": "2026-04-22T14:30:00+05:30",
+    "calibration_last": "2026-07-02T14:45:00+05:30",
+    "holdout_rows": 602,
+    "holdout_first": "2026-07-02T14:50:00+05:30",
+    "holdout_last": "2026-08-06T13:25:00+05:30",
+    "models_fit_on": "original training partition only",
+    "calibrators_fit_on": "first two thirds of original validation partition only",
+    "holdout_metrics": {
+      "uncalibrated": {
+        "accuracy": 0.3920265780730897,
+        "balanced_accuracy": 0.38621303272087654,
+        "macro_f1": 0.37900390952716534,
+        "weighted_f1": 0.38190995951947815,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.38571428571428573,
+            "recall": 0.2755102040816326,
+            "f1": 0.32142857142857145,
+            "support": 196
+          },
+          "SIDEWAYS": {
+            "precision": 0.40066225165562913,
+            "recall": 0.5654205607476636,
+            "f1": 0.4689922480620155,
+            "support": 214
+          },
+          "UP": {
+            "precision": 0.38125,
+            "recall": 0.3177083333333333,
+            "f1": 0.3465909090909091,
+            "support": 192
+          }
+        },
+        "multiclass_log_loss": 1.088404076284501,
+        "multiclass_brier_score": 0.6598431141663097,
+        "confusion_matrix": [
+          [
+            54,
+            87,
+            55
+          ],
+          [
+            49,
+            121,
+            44
+          ],
+          [
+            37,
+            94,
+            61
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "sigmoid": {
+        "accuracy": 0.3654485049833887,
+        "balanced_accuracy": 0.3604760050437621,
+        "macro_f1": 0.35135606564177996,
+        "weighted_f1": 0.35452156287467157,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.33047210300429186,
+            "recall": 0.39285714285714285,
+            "f1": 0.358974358974359,
+            "support": 196
+          },
+          "SIDEWAYS": {
+            "precision": 0.39325842696629215,
+            "recall": 0.49065420560747663,
+            "f1": 0.4365904365904366,
+            "support": 214
+          },
+          "UP": {
+            "precision": 0.37254901960784315,
+            "recall": 0.19791666666666666,
+            "f1": 0.2585034013605442,
+            "support": 192
+          }
+        },
+        "multiclass_log_loss": 1.0884074031919906,
+        "multiclass_brier_score": 0.6598614569226291,
+        "confusion_matrix": [
+          [
+            77,
+            79,
+            40
+          ],
+          [
+            85,
+            105,
+            24
+          ],
+          [
+            71,
+            83,
+            38
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "isotonic": {
+        "accuracy": 0.37375415282392027,
+        "balanced_accuracy": 0.36962643312776816,
+        "macro_f1": 0.35027108103534177,
+        "weighted_f1": 0.35350621493475737,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.34494773519163763,
+            "recall": 0.5051020408163265,
+            "f1": 0.40993788819875776,
+            "support": 196
+          },
+          "SIDEWAYS": {
+            "precision": 0.4016393442622951,
+            "recall": 0.45794392523364486,
+            "f1": 0.4279475982532751,
+            "support": 214
+          },
+          "UP": {
+            "precision": 0.39436619718309857,
+            "recall": 0.14583333333333334,
+            "f1": 0.21292775665399238,
+            "support": 192
+          }
+        },
+        "multiclass_log_loss": 1.0941024497487004,
+        "multiclass_brier_score": 0.6642328395532221,
+        "confusion_matrix": [
+          [
+            99,
+            70,
+            27
+          ],
+          [
+            100,
+            98,
+            16
+          ],
+          [
+            88,
+            76,
+            28
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      }
+    },
+    "reliability": {
+      "uncalibrated": {
+        "DOWN": [
+          {
+            "mean_probability": 0.27159880878894926,
+            "observed_frequency": 0.3010204081632653,
+            "count": 196
+          },
+          {
+            "mean_probability": 0.3413989671022018,
+            "observed_frequency": 0.329923273657289,
+            "count": 391
+          },
+          {
+            "mean_probability": 0.4197745469100443,
+            "observed_frequency": 0.5333333333333333,
+            "count": 15
+          }
+        ],
+        "SIDEWAYS": [
+          {
+            "mean_probability": 0.1846153821385651,
+            "observed_frequency": 0.0,
+            "count": 4
+          },
+          {
+            "mean_probability": 0.2731107586409399,
+            "observed_frequency": 0.26956521739130435,
+            "count": 115
+          },
+          {
+            "mean_probability": 0.34883549902460836,
+            "observed_frequency": 0.3519061583577713,
+            "count": 341
+          },
+          {
+            "mean_probability": 0.4435544565002295,
+            "observed_frequency": 0.46017699115044247,
+            "count": 113
+          },
+          {
+            "mean_probability": 0.5217027985717038,
+            "observed_frequency": 0.3793103448275862,
+            "count": 29
+          }
+        ],
+        "UP": [
+          {
+            "mean_probability": 0.1859876511732356,
+            "observed_frequency": 0.0,
+            "count": 1
+          },
+          {
+            "mean_probability": 0.265838202952184,
+            "observed_frequency": 0.2672811059907834,
+            "count": 217
+          },
+          {
+            "mean_probability": 0.34109042624792013,
+            "observed_frequency": 0.336231884057971,
+            "count": 345
+          },
+          {
+            "mean_probability": 0.43614079839512054,
+            "observed_frequency": 0.47368421052631576,
+            "count": 38
+          },
+          {
+            "mean_probability": 0.5104553676510429,
+            "observed_frequency": 0.0,
+            "count": 1
+          }
+        ]
+      },
+      "sigmoid": {
+        "DOWN": [
+          {
+            "mean_probability": 0.29163453369768255,
+            "observed_frequency": 0.2682926829268293,
+            "count": 41
+          },
+          {
+            "mean_probability": 0.34519214089463274,
+            "observed_frequency": 0.3242753623188406,
+            "count": 552
+          },
+          {
+            "mean_probability": 0.40848653193565476,
+            "observed_frequency": 0.6666666666666666,
+            "count": 9
+          }
+        ],
+        "SIDEWAYS": [
+          {
+            "mean_probability": 0.18756448835730563,
+            "observed_frequency": 0.0,
+            "count": 4
+          },
+          {
+            "mean_probability": 0.2745470283390851,
+            "observed_frequency": 0.27205882352941174,
+            "count": 136
+          },
+          {
+            "mean_probability": 0.3439283876266223,
+            "observed_frequency": 0.3638888888888889,
+            "count": 360
+          },
+          {
+            "mean_probability": 0.43994722532382896,
+            "observed_frequency": 0.45098039215686275,
+            "count": 102
+          }
+        ],
+        "UP": [
+          {
+            "mean_probability": 0.27027660208233273,
+            "observed_frequency": 0.25333333333333335,
+            "count": 225
+          },
+          {
+            "mean_probability": 0.335314847632452,
+            "observed_frequency": 0.35294117647058826,
+            "count": 357
+          },
+          {
+            "mean_probability": 0.42617085738336147,
+            "observed_frequency": 0.45,
+            "count": 20
+          }
+        ]
+      },
+      "isotonic": {
+        "DOWN": [
+          {
+            "mean_probability": 0.19854014598540146,
+            "observed_frequency": 0.0,
+            "count": 3
+          },
+          {
+            "mean_probability": 0.27370818834779165,
+            "observed_frequency": 0.3314285714285714,
+            "count": 175
+          },
+          {
+            "mean_probability": 0.3556221050587803,
+            "observed_frequency": 0.3104325699745547,
+            "count": 393
+          },
+          {
+            "mean_probability": 0.4149480595119953,
+            "observed_frequency": 0.5161290322580645,
+            "count": 31
+          }
+        ],
+        "SIDEWAYS": [
+          {
+            "mean_probability": 0.0,
+            "observed_frequency": 0.0,
+            "count": 4
+          },
+          {
+            "mean_probability": 0.16018353324874454,
+            "observed_frequency": 0.15384615384615385,
+            "count": 13
+          },
+          {
+            "mean_probability": 0.27721439961167904,
+            "observed_frequency": 0.29411764705882354,
+            "count": 102
+          },
+          {
+            "mean_probability": 0.3412904507005651,
+            "observed_frequency": 0.36,
+            "count": 375
+          },
+          {
+            "mean_probability": 0.43886596101617326,
+            "observed_frequency": 0.4126984126984127,
+            "count": 63
+          },
+          {
+            "mean_probability": 0.537755334586417,
+            "observed_frequency": 0.631578947368421,
+            "count": 19
+          },
+          {
+            "mean_probability": 0.6169683556011611,
+            "observed_frequency": 0.34615384615384615,
+            "count": 26
+          }
+        ],
+        "UP": [
+          {
+            "mean_probability": 0.1533872969445692,
+            "observed_frequency": 0.28846153846153844,
+            "count": 52
+          },
+          {
+            "mean_probability": 0.2596519059922242,
+            "observed_frequency": 0.25,
+            "count": 88
+          },
+          {
+            "mean_probability": 0.3319981164808253,
+            "observed_frequency": 0.3310344827586207,
+            "count": 435
+          },
+          {
+            "mean_probability": 0.43542032342413517,
+            "observed_frequency": 0.5,
+            "count": 12
+          },
+          {
+            "mean_probability": 0.5371199457131257,
+            "observed_frequency": 0.35714285714285715,
+            "count": 14
+          },
+          {
+            "mean_probability": 0.6439006574141709,
+            "observed_frequency": 0.0,
+            "count": 1
+          }
+        ]
+      }
+    }
+  },
+  "candidate_freeze": {
+    "selection_policy": "Require validation macro-F1 >= baseline + 0.01, validation log loss <= baseline + 0.01, and walk-forward mean macro-F1 >= baseline + 0.005; select by walk-forward macro-F1, then validation macro-F1, then validation log loss.",
+    "test_accessed_before_freeze": false,
+    "baseline_validation_metrics": {
+      "accuracy": 0.36766334440753046,
+      "balanced_accuracy": 0.36760014276693304,
+      "macro_f1": 0.36610611338584054,
+      "weighted_f1": 0.36591967232935013,
+      "class_metrics": {
+        "DOWN": {
+          "precision": 0.35676625659050965,
+          "recall": 0.32222222222222224,
+          "f1": 0.3386155129274395,
+          "support": 630
+        },
+        "SIDEWAYS": {
+          "precision": 0.3814229249011858,
+          "recall": 0.3397887323943662,
+          "f1": 0.35940409683426444,
+          "support": 568
+        },
+        "UP": {
+          "precision": 0.36662106703146374,
+          "recall": 0.4407894736842105,
+          "f1": 0.40029873039581776,
+          "support": 608
+        }
+      },
+      "multiclass_log_loss": 1.08818078761718,
+      "multiclass_brier_score": 0.6600199225488731,
+      "confusion_matrix": [
+        [
+          203,
+          154,
+          273
+        ],
+        [
+          185,
+          193,
+          190
+        ],
+        [
+          181,
+          159,
+          268
+        ]
+      ],
+      "class_labels": [
+        "DOWN",
+        "SIDEWAYS",
+        "UP"
+      ]
+    },
+    "baseline_walk_forward_macro_f1_mean": 0.36648257866469963,
+    "selected_candidate": null,
+    "decision": "retain_existing_baseline_no_qualified_candidate",
+    "candidate_configuration": null,
+    "candidate_features": null,
+    "candidate_feature_count": null,
+    "candidate_validation_metrics": null,
+    "candidate_walk_forward": null,
+    "frozen_at": "2026-12-07T12:49:49.303839+05:30"
+  },
+  "final_test": {
+    "status": "not re-evaluated",
+    "reason": "No candidate met the predeclared validation and walk-forward selection thresholds.",
+    "existing_baseline_test_metrics": {
+      "accuracy": 0.3899336283185841,
+      "balanced_accuracy": 0.387173700146884,
+      "macro_f1": 0.38589365811794996,
+      "weighted_f1": 0.38830742426346543,
+      "multiclass_log_loss": 1.0785553815763251,
+      "multiclass_brier_score": 0.652892,
+      "confusion_matrix": [
+        [
+          165,
+          182,
+          227
+        ],
+        [
+          146,
+          298,
+          182
+        ],
+        [
+          206,
+          160,
+          242
+        ]
+      ]
+    },
+    "note": "Published frozen baseline test results are referenced; no new model was evaluated on test."
+  },
+  "test_baselines": null,
+  "production_artifacts_modified": false
+}

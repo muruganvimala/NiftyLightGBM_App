@@ -1,0 +1,388 @@
+{
+  "calibration_rows": 1204,
+  "calibration_first": "2026-04-22T14:30:00+05:30",
+  "calibration_last": "2026-07-02T14:45:00+05:30",
+  "holdout_rows": 602,
+  "holdout_first": "2026-07-02T14:50:00+05:30",
+  "holdout_last": "2026-08-06T13:25:00+05:30",
+  "models_fit_on": "original training partition only",
+  "calibrators_fit_on": "first two thirds of original validation partition only",
+  "holdout_metrics": {
+    "uncalibrated": {
+      "accuracy": 0.3920265780730897,
+      "balanced_accuracy": 0.38621303272087654,
+      "macro_f1": 0.37900390952716534,
+      "weighted_f1": 0.38190995951947815,
+      "class_metrics": {
+        "DOWN": {
+          "precision": 0.38571428571428573,
+          "recall": 0.2755102040816326,
+          "f1": 0.32142857142857145,
+          "support": 196
+        },
+        "SIDEWAYS": {
+          "precision": 0.40066225165562913,
+          "recall": 0.5654205607476636,
+          "f1": 0.4689922480620155,
+          "support": 214
+        },
+        "UP": {
+          "precision": 0.38125,
+          "recall": 0.3177083333333333,
+          "f1": 0.3465909090909091,
+          "support": 192
+        }
+      },
+      "multiclass_log_loss": 1.088404076284501,
+      "multiclass_brier_score": 0.6598431141663097,
+      "confusion_matrix": [
+        [
+          54,
+          87,
+          55
+        ],
+        [
+          49,
+          121,
+          44
+        ],
+        [
+          37,
+          94,
+          61
+        ]
+      ],
+      "class_labels": [
+        "DOWN",
+        "SIDEWAYS",
+        "UP"
+      ]
+    },
+    "sigmoid": {
+      "accuracy": 0.3654485049833887,
+      "balanced_accuracy": 0.3604760050437621,
+      "macro_f1": 0.35135606564177996,
+      "weighted_f1": 0.35452156287467157,
+      "class_metrics": {
+        "DOWN": {
+          "precision": 0.33047210300429186,
+          "recall": 0.39285714285714285,
+          "f1": 0.358974358974359,
+          "support": 196
+        },
+        "SIDEWAYS": {
+          "precision": 0.39325842696629215,
+          "recall": 0.49065420560747663,
+          "f1": 0.4365904365904366,
+          "support": 214
+        },
+        "UP": {
+          "precision": 0.37254901960784315,
+          "recall": 0.19791666666666666,
+          "f1": 0.2585034013605442,
+          "support": 192
+        }
+      },
+      "multiclass_log_loss": 1.0884074031919906,
+      "multiclass_brier_score": 0.6598614569226291,
+      "confusion_matrix": [
+        [
+          77,
+          79,
+          40
+        ],
+        [
+          85,
+          105,
+          24
+        ],
+        [
+          71,
+          83,
+          38
+        ]
+      ],
+      "class_labels": [
+        "DOWN",
+        "SIDEWAYS",
+        "UP"
+      ]
+    },
+    "isotonic": {
+      "accuracy": 0.37375415282392027,
+      "balanced_accuracy": 0.36962643312776816,
+      "macro_f1": 0.35027108103534177,
+      "weighted_f1": 0.35350621493475737,
+      "class_metrics": {
+        "DOWN": {
+          "precision": 0.34494773519163763,
+          "recall": 0.5051020408163265,
+          "f1": 0.40993788819875776,
+          "support": 196
+        },
+        "SIDEWAYS": {
+          "precision": 0.4016393442622951,
+          "recall": 0.45794392523364486,
+          "f1": 0.4279475982532751,
+          "support": 214
+        },
+        "UP": {
+          "precision": 0.39436619718309857,
+          "recall": 0.14583333333333334,
+          "f1": 0.21292775665399238,
+          "support": 192
+        }
+      },
+      "multiclass_log_loss": 1.0941024497487004,
+      "multiclass_brier_score": 0.6642328395532221,
+      "confusion_matrix": [
+        [
+          99,
+          70,
+          27
+        ],
+        [
+          100,
+          98,
+          16
+        ],
+        [
+          88,
+          76,
+          28
+        ]
+      ],
+      "class_labels": [
+        "DOWN",
+        "SIDEWAYS",
+        "UP"
+      ]
+    }
+  },
+  "reliability": {
+    "uncalibrated": {
+      "DOWN": [
+        {
+          "mean_probability": 0.27159880878894926,
+          "observed_frequency": 0.3010204081632653,
+          "count": 196
+        },
+        {
+          "mean_probability": 0.3413989671022018,
+          "observed_frequency": 0.329923273657289,
+          "count": 391
+        },
+        {
+          "mean_probability": 0.4197745469100443,
+          "observed_frequency": 0.5333333333333333,
+          "count": 15
+        }
+      ],
+      "SIDEWAYS": [
+        {
+          "mean_probability": 0.1846153821385651,
+          "observed_frequency": 0.0,
+          "count": 4
+        },
+        {
+          "mean_probability": 0.2731107586409399,
+          "observed_frequency": 0.26956521739130435,
+          "count": 115
+        },
+        {
+          "mean_probability": 0.34883549902460836,
+          "observed_frequency": 0.3519061583577713,
+          "count": 341
+        },
+        {
+          "mean_probability": 0.4435544565002295,
+          "observed_frequency": 0.46017699115044247,
+          "count": 113
+        },
+        {
+          "mean_probability": 0.5217027985717038,
+          "observed_frequency": 0.3793103448275862,
+          "count": 29
+        }
+      ],
+      "UP": [
+        {
+          "mean_probability": 0.1859876511732356,
+          "observed_frequency": 0.0,
+          "count": 1
+        },
+        {
+          "mean_probability": 0.265838202952184,
+          "observed_frequency": 0.2672811059907834,
+          "count": 217
+        },
+        {
+          "mean_probability": 0.34109042624792013,
+          "observed_frequency": 0.336231884057971,
+          "count": 345
+        },
+        {
+          "mean_probability": 0.43614079839512054,
+          "observed_frequency": 0.47368421052631576,
+          "count": 38
+        },
+        {
+          "mean_probability": 0.5104553676510429,
+          "observed_frequency": 0.0,
+          "count": 1
+        }
+      ]
+    },
+    "sigmoid": {
+      "DOWN": [
+        {
+          "mean_probability": 0.29163453369768255,
+          "observed_frequency": 0.2682926829268293,
+          "count": 41
+        },
+        {
+          "mean_probability": 0.34519214089463274,
+          "observed_frequency": 0.3242753623188406,
+          "count": 552
+        },
+        {
+          "mean_probability": 0.40848653193565476,
+          "observed_frequency": 0.6666666666666666,
+          "count": 9
+        }
+      ],
+      "SIDEWAYS": [
+        {
+          "mean_probability": 0.18756448835730563,
+          "observed_frequency": 0.0,
+          "count": 4
+        },
+        {
+          "mean_probability": 0.2745470283390851,
+          "observed_frequency": 0.27205882352941174,
+          "count": 136
+        },
+        {
+          "mean_probability": 0.3439283876266223,
+          "observed_frequency": 0.3638888888888889,
+          "count": 360
+        },
+        {
+          "mean_probability": 0.43994722532382896,
+          "observed_frequency": 0.45098039215686275,
+          "count": 102
+        }
+      ],
+      "UP": [
+        {
+          "mean_probability": 0.27027660208233273,
+          "observed_frequency": 0.25333333333333335,
+          "count": 225
+        },
+        {
+          "mean_probability": 0.335314847632452,
+          "observed_frequency": 0.35294117647058826,
+          "count": 357
+        },
+        {
+          "mean_probability": 0.42617085738336147,
+          "observed_frequency": 0.45,
+          "count": 20
+        }
+      ]
+    },
+    "isotonic": {
+      "DOWN": [
+        {
+          "mean_probability": 0.19854014598540146,
+          "observed_frequency": 0.0,
+          "count": 3
+        },
+        {
+          "mean_probability": 0.27370818834779165,
+          "observed_frequency": 0.3314285714285714,
+          "count": 175
+        },
+        {
+          "mean_probability": 0.3556221050587803,
+          "observed_frequency": 0.3104325699745547,
+          "count": 393
+        },
+        {
+          "mean_probability": 0.4149480595119953,
+          "observed_frequency": 0.5161290322580645,
+          "count": 31
+        }
+      ],
+      "SIDEWAYS": [
+        {
+          "mean_probability": 0.0,
+          "observed_frequency": 0.0,
+          "count": 4
+        },
+        {
+          "mean_probability": 0.16018353324874454,
+          "observed_frequency": 0.15384615384615385,
+          "count": 13
+        },
+        {
+          "mean_probability": 0.27721439961167904,
+          "observed_frequency": 0.29411764705882354,
+          "count": 102
+        },
+        {
+          "mean_probability": 0.3412904507005651,
+          "observed_frequency": 0.36,
+          "count": 375
+        },
+        {
+          "mean_probability": 0.43886596101617326,
+          "observed_frequency": 0.4126984126984127,
+          "count": 63
+        },
+        {
+          "mean_probability": 0.537755334586417,
+          "observed_frequency": 0.631578947368421,
+          "count": 19
+        },
+        {
+          "mean_probability": 0.6169683556011611,
+          "observed_frequency": 0.34615384615384615,
+          "count": 26
+        }
+      ],
+      "UP": [
+        {
+          "mean_probability": 0.1533872969445692,
+          "observed_frequency": 0.28846153846153844,
+          "count": 52
+        },
+        {
+          "mean_probability": 0.2596519059922242,
+          "observed_frequency": 0.25,
+          "count": 88
+        },
+        {
+          "mean_probability": 0.3319981164808253,
+          "observed_frequency": 0.3310344827586207,
+          "count": 435
+        },
+        {
+          "mean_probability": 0.43542032342413517,
+          "observed_frequency": 0.5,
+          "count": 12
+        },
+        {
+          "mean_probability": 0.5371199457131257,
+          "observed_frequency": 0.35714285714285715,
+          "count": 14
+        },
+        {
+          "mean_probability": 0.6439006574141709,
+          "observed_frequency": 0.0,
+          "count": 1
+        }
+      ]
+    }
+  }
+}

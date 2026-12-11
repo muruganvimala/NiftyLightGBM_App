@@ -1,0 +1,178 @@
+{
+  "timezone": "Asia/Kolkata",
+  "updated_at": "2026-12-07T14:31:50.237525+05:30",
+  "futures": {
+    "contract_symbol": "NIFTY29DEC26FUT",
+    "contract_token": "58875",
+    "contract_expiry": "2026-12-29",
+    "requested_start": "2026-12-07",
+    "requested_end": "2026-12-07",
+    "price_rows_received": 62,
+    "price_rows_saved": 61,
+    "price_overlaps": 0,
+    "incomplete_candles_rejected": 1,
+    "price_actual_start": "2026-12-07T09:15:00+05:30",
+    "price_actual_end": "2026-12-07T14:15:00+05:30",
+    "price_session_rows": {
+      "2026-12-07": {
+        "count": 61,
+        "first_timestamp": "2026-12-07T09:15:00+05:30",
+        "last_timestamp": "2026-12-07T14:15:00+05:30"
+      }
+    },
+    "price_duplicate_timestamps": 0,
+    "price_missing_ohlcv_values": 0,
+    "price_invalid_ohlc_rows": 0,
+    "price_intraday_missing_intervals": 0,
+    "price_outside_regular_session_rows": 0,
+    "price_zero_volume_rows": 0,
+    "oi_rows_received": 61,
+    "oi_rows_saved": 61,
+    "oi_overlaps": 0,
+    "oi_missing_timestamps": 0,
+    "retrieved_at": "2026-12-07T14:24:33.697633+05:30",
+    "data_available_at": "2026-12-07T14:24:33.697633+05:30",
+    "prospective_freshness_enforced": true,
+    "historical_contract_note": "This is one explicitly resolved contract, not a continuous or rolled futures series."
+  },
+  "options_snapshot": {
+    "snapshot_id": "5bac7306-6d25-421b-a93e-5c24c28622e0",
+    "expiry": "2026-12-08",
+    "contract_count_expected": 268,
+    "contract_count_saved": 268,
+    "overlaps": 0,
+    "capture_started_at": "2026-12-07T13:18:36.487812+05:30",
+    "capture_completed_at": "2026-12-07T13:18:47.308045+05:30",
+    "source_timestamp_min": "2026-12-07T13:16:41+05:30",
+    "source_timestamp_max": "2026-12-07T13:18:47+05:30",
+    "source_age_min_seconds": 0.308045,
+    "source_age_max_seconds": 126.308045,
+    "missing_token_count": 0,
+    "market_data_mode": "FULL",
+    "requests_used": 6,
+    "retrieved_at": "2026-12-07T13:18:47.308045+05:30",
+    "historical_options_chain_available": false
+  },
+  "source_quality_audit": {
+    "audit_scope": "point-in-time snapshot of derivative files at audit time",
+    "audited_at": null,
+    "audit_timestamp_status": "not recorded for this audit",
+    "futures": {
+      "rows": 307,
+      "total_observations": 307,
+      "date_coverage": {
+        "market_start": "2026-12-01T09:15:00+05:30",
+        "market_end": "2026-12-04T15:30:00+05:30",
+        "availability_start": "2026-12-07T13:18:17.321528+05:30",
+        "availability_end": "2026-12-07T13:18:17.321528+05:30"
+      },
+      "duplicate_timestamp_contract_keys": 0,
+      "out_of_order": false,
+      "missing_ohlcv_values": 0,
+      "missing_required_fields": 0,
+      "invalid_ohlc_or_negative_volume_rows": 0,
+      "missing_intraday_intervals_between_records": 0,
+      "stale_observations_at_collection": 307,
+      "availability_timestamp_invalid_rows": 0,
+      "outside_regular_session_rows": 3,
+      "zero_volume_rows": 0,
+      "sessions": {
+        "2026-12-01": {
+          "rows": 77,
+          "first_timestamp": "2026-12-01T09:15:00+05:30",
+          "last_timestamp": "2026-12-01T15:35:00+05:30"
+        },
+        "2026-12-02": {
+          "rows": 77,
+          "first_timestamp": "2026-12-02T09:15:00+05:30",
+          "last_timestamp": "2026-12-02T15:35:00+05:30"
+        },
+        "2026-12-03": {
+          "rows": 77,
+          "first_timestamp": "2026-12-03T09:15:00+05:30",
+          "last_timestamp": "2026-12-03T15:35:00+05:30"
+        },
+        "2026-12-04": {
+          "rows": 76,
+          "first_timestamp": "2026-12-04T09:15:00+05:30",
+          "last_timestamp": "2026-12-04T15:30:00+05:30"
+        }
+      }
+    },
+    "futures_oi": {
+      "rows": 307,
+      "total_observations": 307,
+      "date_coverage": {
+        "market_start": "2026-12-01T09:15:00+05:30",
+        "market_end": "2026-12-04T15:30:00+05:30",
+        "availability_start": "2026-12-07T13:18:18.793278+05:30",
+        "availability_end": "2026-12-07T13:18:18.793278+05:30"
+      },
+      "duplicate_timestamp_contract_keys": 0,
+      "missing_oi_values": 0,
+      "negative_oi_values": 0,
+      "missing_required_fields": 0,
+      "stale_observations_at_collection": 307,
+      "availability_timestamp_invalid_rows": 0
+    },
+    "options": {
+      "rows": 268,
+      "total_observations": 268,
+      "snapshot_count": 1,
+      "date_coverage": {
+        "market_start": "2026-12-07T13:16:41+05:30",
+        "market_end": "2026-12-07T13:18:47+05:30",
+        "availability_start": "2026-12-07T13:18:47.308045+05:30",
+        "availability_end": "2026-12-07T13:18:47.308045+05:30"
+      },
+      "availability_timestamp_present": true,
+      "duplicate_snapshot_tokens": 0,
+      "partial_snapshots": [],
+      "missing_oi_or_strike_values": 0,
+      "missing_required_fields": 1072,
+      "underlying_timestamp_invalid_rows": 268,
+      "missing_expected_snapshot_intervals": 0,
+      "negative_oi_values": 0,
+      "feed_timestamp_after_request_return_rows": 32,
+      "future_market_timestamps_after_capture": 0,
+      "stale_observation_rows_at_capture": 0,
+      "stale_snapshots": [],
+      "availability_timestamp_invalid_rows": 0,
+      "conservative_data_available_at_by_snapshot": {
+        "5bac7306-6d25-421b-a93e-5c24c28622e0": "2026-12-07T13:18:47.308045+05:30"
+      },
+      "capture_intervals_assessable": false
+    },
+    "development_alignment": {
+      "development_index_candles": 10243,
+      "futures_usable_aligned_samples": 0,
+      "options_usable_aligned_samples": 0,
+      "combined_usable_aligned_samples": 0,
+      "test_partition_accessed": false
+    }
+  },
+  "last_scheduled_collection": {
+    "status": "partial",
+    "cycle_at": "2026-12-07T14:24:28.915913+05:30",
+    "interval_minutes": 5,
+    "futures_status": "completed",
+    "options_status": "failed",
+    "collection_scope": "this_cycle_only",
+    "futures": {
+      "price_rows_received": 62,
+      "price_rows_saved": 61,
+      "oi_rows_received": 61,
+      "oi_rows_saved": 61,
+      "retrieved_at": "2026-12-07T14:24:33.697633+05:30",
+      "data_available_at": "2026-12-07T14:24:33.697633+05:30"
+    },
+    "options": {
+      "status": "failed",
+      "error_type": "DerivativesDataError",
+      "failure_stage": "snapshot_options (internal stage unknown)",
+      "diagnostic_message": "The original exception message and traceback were not retained; the exact validation or request cause cannot be determined retrospectively.",
+      "collection_at": "2026-12-07T14:24:28.915913+05:30",
+      "traceback_logged": false
+    }
+  }
+}

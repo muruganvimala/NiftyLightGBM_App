@@ -1,0 +1,63 @@
+{
+  "selection_policy": "Require validation macro-F1 >= baseline + 0.01, validation log loss <= baseline + 0.01, and walk-forward mean macro-F1 >= baseline + 0.005; select by walk-forward macro-F1, then validation macro-F1, then validation log loss.",
+  "test_accessed_before_freeze": false,
+  "baseline_validation_metrics": {
+    "accuracy": 0.36766334440753046,
+    "balanced_accuracy": 0.36760014276693304,
+    "macro_f1": 0.36610611338584054,
+    "weighted_f1": 0.36591967232935013,
+    "class_metrics": {
+      "DOWN": {
+        "precision": 0.35676625659050965,
+        "recall": 0.32222222222222224,
+        "f1": 0.3386155129274395,
+        "support": 630
+      },
+      "SIDEWAYS": {
+        "precision": 0.3814229249011858,
+        "recall": 0.3397887323943662,
+        "f1": 0.35940409683426444,
+        "support": 568
+      },
+      "UP": {
+        "precision": 0.36662106703146374,
+        "recall": 0.4407894736842105,
+        "f1": 0.40029873039581776,
+        "support": 608
+      }
+    },
+    "multiclass_log_loss": 1.08818078761718,
+    "multiclass_brier_score": 0.6600199225488731,
+    "confusion_matrix": [
+      [
+        203,
+        154,
+        273
+      ],
+      [
+        185,
+        193,
+        190
+      ],
+      [
+        181,
+        159,
+        268
+      ]
+    ],
+    "class_labels": [
+      "DOWN",
+      "SIDEWAYS",
+      "UP"
+    ]
+  },
+  "baseline_walk_forward_macro_f1_mean": 0.36648257866469963,
+  "selected_candidate": null,
+  "decision": "retain_existing_baseline_no_qualified_candidate",
+  "candidate_configuration": null,
+  "candidate_features": null,
+  "candidate_feature_count": null,
+  "candidate_validation_metrics": null,
+  "candidate_walk_forward": null,
+  "frozen_at": "2026-12-07T12:49:49.303839+05:30"
+}

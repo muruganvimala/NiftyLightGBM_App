@@ -1,0 +1,1166 @@
+{
+  "runs": [
+    {
+      "name": "baseline_original_75",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 46,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.36766334440753046,
+        "balanced_accuracy": 0.36760014276693304,
+        "macro_f1": 0.36610611338584054,
+        "weighted_f1": 0.36591967232935013,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.35676625659050965,
+            "recall": 0.32222222222222224,
+            "f1": 0.3386155129274395,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.3814229249011858,
+            "recall": 0.3397887323943662,
+            "f1": 0.35940409683426444,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.36662106703146374,
+            "recall": 0.4407894736842105,
+            "f1": 0.40029873039581776,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.08818078761718,
+        "multiclass_brier_score": 0.6600199225488731,
+        "confusion_matrix": [
+          [
+            203,
+            154,
+            273
+          ],
+          [
+            185,
+            193,
+            190
+          ],
+          [
+            181,
+            159,
+            268
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\experiments\\baseline_original_75"
+    },
+    {
+      "name": "correlation_reduced_features",
+      "target_threshold": 0.0002,
+      "feature_count": 44,
+      "best_iteration": 45,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3704318936877076,
+        "balanced_accuracy": 0.3700896166472519,
+        "macro_f1": 0.36732268460371115,
+        "weighted_f1": 0.3671988698863878,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.35611510791366907,
+            "recall": 0.3142857142857143,
+            "f1": 0.33389544688026984,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.39148936170212767,
+            "recall": 0.323943661971831,
+            "f1": 0.35452793834296725,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.367948717948718,
+            "recall": 0.4720394736842105,
+            "f1": 0.41354466858789624,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0900086197994738,
+        "multiclass_brier_score": 0.6612672433663389,
+        "confusion_matrix": [
+          [
+            198,
+            146,
+            286
+          ],
+          [
+            177,
+            184,
+            207
+          ],
+          [
+            181,
+            140,
+            287
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\experiments\\correlation_reduced_features"
+    },
+    {
+      "name": "top_30_gain_features",
+      "target_threshold": 0.0002,
+      "feature_count": 30,
+      "best_iteration": 32,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.36655592469545956,
+        "balanced_accuracy": 0.36632975239350335,
+        "macro_f1": 0.36461570708737745,
+        "weighted_f1": 0.36447746627466887,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.35130434782608694,
+            "recall": 0.32063492063492066,
+            "f1": 0.33526970954356844,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.3821138211382114,
+            "recall": 0.33098591549295775,
+            "f1": 0.35471698113207545,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.3680649526387009,
+            "recall": 0.4473684210526316,
+            "f1": 0.4038604305864885,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0892501750335606,
+        "multiclass_brier_score": 0.6606796941725056,
+        "confusion_matrix": [
+          [
+            202,
+            153,
+            275
+          ],
+          [
+            188,
+            188,
+            192
+          ],
+          [
+            185,
+            151,
+            272
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\experiments\\top_30_gain_features"
+    },
+    {
+      "name": "hyperparameter_01",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 33,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3610188261351052,
+        "balanced_accuracy": 0.36134602449002,
+        "macro_f1": 0.35814024699675473,
+        "weighted_f1": 0.3576497383684406,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.34535104364326374,
+            "recall": 0.28888888888888886,
+            "f1": 0.3146067415730337,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.37896825396825395,
+            "recall": 0.3362676056338028,
+            "f1": 0.35634328358208955,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.36,
+            "recall": 0.4588815789473684,
+            "f1": 0.403470715835141,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0896855516732795,
+        "multiclass_brier_score": 0.6609351031203203,
+        "confusion_matrix": [
+          [
+            182,
+            156,
+            292
+          ],
+          [
+            173,
+            191,
+            204
+          ],
+          [
+            172,
+            157,
+            279
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\experiments\\hyperparameter_01"
+    },
+    {
+      "name": "hyperparameter_02",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 44,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3654485049833887,
+        "balanced_accuracy": 0.3654444944520927,
+        "macro_f1": 0.3630435579403754,
+        "weighted_f1": 0.36289742528534485,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.35911602209944754,
+            "recall": 0.30952380952380953,
+            "f1": 0.33248081841432225,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.37328094302554027,
+            "recall": 0.3345070422535211,
+            "f1": 0.3528319405756732,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.3647214854111406,
+            "recall": 0.45230263157894735,
+            "f1": 0.40381791483113066,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0887218558130558,
+        "multiclass_brier_score": 0.6603356216850457,
+        "confusion_matrix": [
+          [
+            195,
+            163,
+            272
+          ],
+          [
+            171,
+            190,
+            207
+          ],
+          [
+            177,
+            156,
+            275
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\experiments\\hyperparameter_02"
+    },
+    {
+      "name": "hyperparameter_03",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 33,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.37209302325581395,
+        "balanced_accuracy": 0.3714653662717043,
+        "macro_f1": 0.3690899193972104,
+        "weighted_f1": 0.3691669775893405,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.35334476843910806,
+            "recall": 0.326984126984127,
+            "f1": 0.3396537510305029,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.38675213675213677,
+            "recall": 0.31866197183098594,
+            "f1": 0.34942084942084944,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.37748344370860926,
+            "recall": 0.46875,
+            "f1": 0.4181951577402788,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.089209793143392,
+        "multiclass_brier_score": 0.660648889315492,
+        "confusion_matrix": [
+          [
+            206,
+            145,
+            279
+          ],
+          [
+            196,
+            181,
+            191
+          ],
+          [
+            181,
+            142,
+            285
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\experiments\\hyperparameter_03"
+    },
+    {
+      "name": "hyperparameter_04",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 88,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3687707641196013,
+        "balanced_accuracy": 0.36881246053317956,
+        "macro_f1": 0.3676287184174596,
+        "weighted_f1": 0.3672516883186223,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.3542757417102967,
+            "recall": 0.32222222222222224,
+            "f1": 0.33748960931005817,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.39436619718309857,
+            "recall": 0.34507042253521125,
+            "f1": 0.36807511737089205,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.36277173913043476,
+            "recall": 0.43914473684210525,
+            "f1": 0.39732142857142855,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0897518864344236,
+        "multiclass_brier_score": 0.6612214336503428,
+        "confusion_matrix": [
+          [
+            203,
+            146,
+            281
+          ],
+          [
+            184,
+            196,
+            188
+          ],
+          [
+            186,
+            155,
+            267
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\experiments\\hyperparameter_04"
+    },
+    {
+      "name": "hyperparameter_05",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 26,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.37209302325581395,
+        "balanced_accuracy": 0.37198706370778273,
+        "macro_f1": 0.37083046604055686,
+        "weighted_f1": 0.3706848657790899,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.36925795053003535,
+            "recall": 0.33174603174603173,
+            "f1": 0.3494983277591973,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.3888888888888889,
+            "recall": 0.34507042253521125,
+            "f1": 0.3656716417910448,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.36277173913043476,
+            "recall": 0.43914473684210525,
+            "f1": 0.39732142857142855,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0906872922121202,
+        "multiclass_brier_score": 0.6614534052700424,
+        "confusion_matrix": [
+          [
+            209,
+            149,
+            272
+          ],
+          [
+            175,
+            196,
+            197
+          ],
+          [
+            182,
+            159,
+            267
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\experiments\\hyperparameter_05"
+    },
+    {
+      "name": "class_weight_default_weights",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 63,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3687707641196013,
+        "balanced_accuracy": 0.3697192904012771,
+        "macro_f1": 0.36854311303738635,
+        "weighted_f1": 0.36781034523107947,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.35714285714285715,
+            "recall": 0.31746031746031744,
+            "f1": 0.33613445378151263,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.38380281690140844,
+            "recall": 0.38380281690140844,
+            "f1": 0.38380281690140844,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.36578171091445427,
+            "recall": 0.40789473684210525,
+            "f1": 0.3856920684292379,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0882591011529954,
+        "multiclass_brier_score": 0.660075004980091,
+        "confusion_matrix": [
+          [
+            200,
+            174,
+            256
+          ],
+          [
+            176,
+            218,
+            174
+          ],
+          [
+            184,
+            176,
+            248
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\experiments\\class_weight_default_weights"
+    },
+    {
+      "name": "class_weight_down_weighted",
+      "target_threshold": 0.0002,
+      "feature_count": 75,
+      "best_iteration": 44,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3815060908084164,
+        "balanced_accuracy": 0.3775082267484047,
+        "macro_f1": 0.3692267079116913,
+        "weighted_f1": 0.37085978630932065,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.36635706914344685,
+            "recall": 0.5634920634920635,
+            "f1": 0.4440275171982489,
+            "support": 630
+          },
+          "SIDEWAYS": {
+            "precision": 0.38461538461538464,
+            "recall": 0.2992957746478873,
+            "f1": 0.33663366336633666,
+            "support": 568
+          },
+          "UP": {
+            "precision": 0.4151898734177215,
+            "recall": 0.26973684210526316,
+            "f1": 0.3270189431704885,
+            "support": 608
+          }
+        },
+        "multiclass_log_loss": 1.0887220797897497,
+        "multiclass_brier_score": 0.6604002285998086,
+        "confusion_matrix": [
+          [
+            355,
+            135,
+            140
+          ],
+          [
+            307,
+            170,
+            91
+          ],
+          [
+            307,
+            137,
+            164
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\experiments\\class_weight_down_weighted"
+    },
+    {
+      "name": "threshold_3bps",
+      "target_threshold": 0.0003,
+      "feature_count": 75,
+      "best_iteration": 53,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 2166,
+          "percentage": 25.67263245229347
+        },
+        "SIDEWAYS": {
+          "count": 4095,
+          "percentage": 48.536209553158706
+        },
+        "UP": {
+          "count": 2176,
+          "percentage": 25.791157994547824
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 508,
+          "percentage": 28.12846068660022
+        },
+        "SIDEWAYS": {
+          "count": 797,
+          "percentage": 44.13067552602436
+        },
+        "UP": {
+          "count": 501,
+          "percentage": 27.740863787375414
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3903654485049834,
+        "balanced_accuracy": 0.38543873074776686,
+        "macro_f1": 0.3800919296975236,
+        "weighted_f1": 0.39470774645328993,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.2979591836734694,
+            "recall": 0.2874015748031496,
+            "f1": 0.2925851703406814,
+            "support": 508
+          },
+          "SIDEWAYS": {
+            "precision": 0.5405844155844156,
+            "recall": 0.4178168130489335,
+            "f1": 0.4713375796178344,
+            "support": 797
+          },
+          "UP": {
+            "precision": 0.32285714285714284,
+            "recall": 0.45109780439121755,
+            "f1": 0.37635303913405493,
+            "support": 501
+          }
+        },
+        "multiclass_log_loss": 1.0879745733934312,
+        "multiclass_brier_score": 0.6579682166632794,
+        "confusion_matrix": [
+          [
+            146,
+            144,
+            218
+          ],
+          [
+            208,
+            333,
+            256
+          ],
+          [
+            136,
+            139,
+            226
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\experiments\\threshold_3bps"
+    },
+    {
+      "name": "threshold_5bps",
+      "target_threshold": 0.0005,
+      "feature_count": 75,
+      "best_iteration": 819,
+      "training_class_distribution": {
+        "DOWN": {
+          "count": 1310,
+          "percentage": 15.526846035320611
+        },
+        "SIDEWAYS": {
+          "count": 5779,
+          "percentage": 68.49591086879222
+        },
+        "UP": {
+          "count": 1348,
+          "percentage": 15.977243095887165
+        }
+      },
+      "validation_class_distribution": {
+        "DOWN": {
+          "count": 327,
+          "percentage": 18.106312292358805
+        },
+        "SIDEWAYS": {
+          "count": 1178,
+          "percentage": 65.22702104097453
+        },
+        "UP": {
+          "count": 301,
+          "percentage": 16.666666666666668
+        }
+      },
+      "metrics": {
+        "accuracy": 0.5609080841638981,
+        "balanced_accuracy": 0.3888041317772362,
+        "macro_f1": 0.3883484832288408,
+        "weighted_f1": 0.5510814531874625,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.22529644268774704,
+            "recall": 0.1743119266055046,
+            "f1": 0.19655172413793104,
+            "support": 327
+          },
+          "SIDEWAYS": {
+            "precision": 0.7098070739549839,
+            "recall": 0.7495755517826825,
+            "f1": 0.7291494632535095,
+            "support": 1178
+          },
+          "UP": {
+            "precision": 0.23624595469255663,
+            "recall": 0.2425249169435216,
+            "f1": 0.23934426229508196,
+            "support": 301
+          }
+        },
+        "multiclass_log_loss": 0.9682196989335545,
+        "multiclass_brier_score": 0.565816179301344,
+        "confusion_matrix": [
+          [
+            57,
+            184,
+            86
+          ],
+          [
+            145,
+            883,
+            150
+          ],
+          [
+            51,
+            177,
+            73
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\experiments\\threshold_5bps"
+    }
+  ],
+  "threshold_sensitivity": [
+    {
+      "threshold_bps": 3,
+      "dataset_path": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\threshold_datasets\\sideways_3bps.csv",
+      "samples": 12055,
+      "class_distribution": {
+        "DOWN": {
+          "count": 3114,
+          "percentage": 25.83160514309415
+        },
+        "SIDEWAYS": {
+          "count": 5786,
+          "percentage": 47.99668187474077
+        },
+        "UP": {
+          "count": 3155,
+          "percentage": 26.171712982165076
+        }
+      },
+      "metrics": {
+        "accuracy": 0.3903654485049834,
+        "balanced_accuracy": 0.38543873074776686,
+        "macro_f1": 0.3800919296975236,
+        "weighted_f1": 0.39470774645328993,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.2979591836734694,
+            "recall": 0.2874015748031496,
+            "f1": 0.2925851703406814,
+            "support": 508
+          },
+          "SIDEWAYS": {
+            "precision": 0.5405844155844156,
+            "recall": 0.4178168130489335,
+            "f1": 0.4713375796178344,
+            "support": 797
+          },
+          "UP": {
+            "precision": 0.32285714285714284,
+            "recall": 0.45109780439121755,
+            "f1": 0.37635303913405493,
+            "support": 501
+          }
+        },
+        "multiclass_log_loss": 1.0879745733934312,
+        "multiclass_brier_score": 0.6579682166632794,
+        "confusion_matrix": [
+          [
+            146,
+            144,
+            218
+          ],
+          [
+            208,
+            333,
+            256
+          ],
+          [
+            136,
+            139,
+            226
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\experiments\\threshold_3bps"
+    },
+    {
+      "threshold_bps": 5,
+      "dataset_path": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\threshold_datasets\\sideways_5bps.csv",
+      "samples": 12055,
+      "class_distribution": {
+        "DOWN": {
+          "count": 1883,
+          "percentage": 15.620074657818332
+        },
+        "SIDEWAYS": {
+          "count": 8239,
+          "percentage": 68.34508502695977
+        },
+        "UP": {
+          "count": 1933,
+          "percentage": 16.0348403152219
+        }
+      },
+      "metrics": {
+        "accuracy": 0.5609080841638981,
+        "balanced_accuracy": 0.3888041317772362,
+        "macro_f1": 0.3883484832288408,
+        "weighted_f1": 0.5510814531874625,
+        "class_metrics": {
+          "DOWN": {
+            "precision": 0.22529644268774704,
+            "recall": 0.1743119266055046,
+            "f1": 0.19655172413793104,
+            "support": 327
+          },
+          "SIDEWAYS": {
+            "precision": 0.7098070739549839,
+            "recall": 0.7495755517826825,
+            "f1": 0.7291494632535095,
+            "support": 1178
+          },
+          "UP": {
+            "precision": 0.23624595469255663,
+            "recall": 0.2425249169435216,
+            "f1": 0.23934426229508196,
+            "support": 301
+          }
+        },
+        "multiclass_log_loss": 0.9682196989335545,
+        "multiclass_brier_score": 0.565816179301344,
+        "confusion_matrix": [
+          [
+            57,
+            184,
+            86
+          ],
+          [
+            145,
+            883,
+            150
+          ],
+          [
+            51,
+            177,
+            73
+          ]
+        ],
+        "class_labels": [
+          "DOWN",
+          "SIDEWAYS",
+          "UP"
+        ]
+      },
+      "artifact_folder": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\experiments\\20261207-124704\\experiments\\threshold_5bps"
+    }
+  ]
+}

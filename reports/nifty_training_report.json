@@ -1,0 +1,336 @@
+{
+  "dataset": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\data\\processed\\nifty_ml_dataset.csv",
+  "total_samples": 12055,
+  "feature_count": 75,
+  "class_mapping": {
+    "0": "DOWN",
+    "1": "SIDEWAYS",
+    "2": "UP"
+  },
+  "splits": {
+    "train": {
+      "rows": 8437,
+      "first": "2024-12-09T13:20:00+05:30",
+      "last": "2026-04-22T14:15:00+05:30",
+      "class_distribution": {
+        "DOWN": {
+          "count": 2766,
+          "percentage": 32.78416498755482
+        },
+        "SIDEWAYS": {
+          "count": 2910,
+          "percentage": 34.49093279601754
+        },
+        "UP": {
+          "count": 2761,
+          "percentage": 32.72490221642764
+        }
+      }
+    },
+    "validation": {
+      "rows": 1806,
+      "first": "2026-04-22T14:30:00+05:30",
+      "last": "2026-08-06T13:25:00+05:30",
+      "class_distribution": {
+        "DOWN": {
+          "count": 630,
+          "percentage": 34.883720930232556
+        },
+        "SIDEWAYS": {
+          "count": 568,
+          "percentage": 31.450719822812847
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.665559246954594
+        }
+      }
+    },
+    "test": {
+      "rows": 1808,
+      "first": "2026-08-06T13:40:00+05:30",
+      "last": "2026-12-04T15:05:00+05:30",
+      "class_distribution": {
+        "DOWN": {
+          "count": 574,
+          "percentage": 31.74778761061947
+        },
+        "SIDEWAYS": {
+          "count": 626,
+          "percentage": 34.623893805309734
+        },
+        "UP": {
+          "count": 608,
+          "percentage": 33.6283185840708
+        }
+      }
+    },
+    "purged_samples": 4,
+    "purge_rule": "One sample removed on each boundary side."
+  },
+  "configuration": {
+    "objective": "multiclass",
+    "num_class": 3,
+    "n_estimators": 1000,
+    "learning_rate": 0.03,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 5,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "selected": {
+      "num_leaves": 31,
+      "max_depth": -1,
+      "min_child_samples": 30,
+      "reg_lambda": 2.0
+    }
+  },
+  "candidate_validation_log_loss": [
+    {
+      "configuration": {
+        "num_leaves": 15,
+        "max_depth": 6,
+        "min_child_samples": 50,
+        "reg_lambda": 2.0
+      },
+      "validation_log_loss": 1.0896855516732795,
+      "best_iteration": 33
+    },
+    {
+      "configuration": {
+        "num_leaves": 31,
+        "max_depth": 8,
+        "min_child_samples": 30,
+        "reg_lambda": 1.0
+      },
+      "validation_log_loss": 1.0888124802935515,
+      "best_iteration": 29
+    },
+    {
+      "configuration": {
+        "num_leaves": 15,
+        "max_depth": -1,
+        "min_child_samples": 50,
+        "reg_lambda": 5.0
+      },
+      "validation_log_loss": 1.0887218558130558,
+      "best_iteration": 44
+    },
+    {
+      "configuration": {
+        "num_leaves": 31,
+        "max_depth": -1,
+        "min_child_samples": 30,
+        "reg_lambda": 2.0
+      },
+      "validation_log_loss": 1.08818078761718,
+      "best_iteration": 46
+    }
+  ],
+  "selected_best_iteration": 46,
+  "validation_metrics": {
+    "accuracy": 0.36766334440753046,
+    "balanced_accuracy": 0.36760014276693304,
+    "precision_recall_f1_by_class": {
+      "DOWN": {
+        "precision": 0.35676625659050965,
+        "recall": 0.32222222222222224,
+        "f1": 0.3386155129274395,
+        "support": 630
+      },
+      "SIDEWAYS": {
+        "precision": 0.3814229249011858,
+        "recall": 0.3397887323943662,
+        "f1": 0.35940409683426444,
+        "support": 568
+      },
+      "UP": {
+        "precision": 0.36662106703146374,
+        "recall": 0.4407894736842105,
+        "f1": 0.40029873039581776,
+        "support": 608
+      }
+    },
+    "macro_f1": 0.36610611338584054,
+    "weighted_f1": 0.36591967232935013,
+    "multiclass_log_loss": 1.08818078761718,
+    "confusion_matrix": [
+      [
+        203,
+        154,
+        273
+      ],
+      [
+        185,
+        193,
+        190
+      ],
+      [
+        181,
+        159,
+        268
+      ]
+    ],
+    "class_labels": [
+      0,
+      1,
+      2
+    ]
+  },
+  "test_metrics": {
+    "accuracy": 0.3899336283185841,
+    "balanced_accuracy": 0.387173700146884,
+    "precision_recall_f1_by_class": {
+      "DOWN": {
+        "precision": 0.3191489361702128,
+        "recall": 0.2874564459930314,
+        "f1": 0.30247479376718606,
+        "support": 574
+      },
+      "SIDEWAYS": {
+        "precision": 0.465625,
+        "recall": 0.476038338658147,
+        "f1": 0.4707740916271722,
+        "support": 626
+      },
+      "UP": {
+        "precision": 0.3717357910906298,
+        "recall": 0.3980263157894737,
+        "f1": 0.38443208895949166,
+        "support": 608
+      }
+    },
+    "macro_f1": 0.38589365811794996,
+    "weighted_f1": 0.38830742426346543,
+    "multiclass_log_loss": 1.0785553815763251,
+    "confusion_matrix": [
+      [
+        165,
+        182,
+        227
+      ],
+      [
+        146,
+        298,
+        182
+      ],
+      [
+        206,
+        160,
+        242
+      ]
+    ],
+    "class_labels": [
+      0,
+      1,
+      2
+    ]
+  },
+  "baselines": {
+    "majority": {
+      "accuracy": 0.34623893805309736,
+      "balanced_accuracy": 0.3333333333333333,
+      "precision_recall_f1_by_class": {
+        "DOWN": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 574
+        },
+        "SIDEWAYS": {
+          "precision": 0.34623893805309736,
+          "recall": 1.0,
+          "f1": 0.514379622021364,
+          "support": 626
+        },
+        "UP": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 608
+        }
+      },
+      "macro_f1": 0.17145987400712134,
+      "weighted_f1": 0.17809825408483068,
+      "multiclass_log_loss": 23.5639371161153,
+      "confusion_matrix": [
+        [
+          0,
+          574,
+          0
+        ],
+        [
+          0,
+          626,
+          0
+        ],
+        [
+          0,
+          608,
+          0
+        ]
+      ],
+      "class_labels": [
+        0,
+        1,
+        2
+      ]
+    },
+    "previous_candle_direction": {
+      "accuracy": 0.33351769911504425,
+      "balanced_accuracy": 0.33266890952347755,
+      "precision_recall_f1_by_class": {
+        "DOWN": {
+          "precision": 0.3049403747870528,
+          "recall": 0.3118466898954704,
+          "f1": 0.30835486649440136,
+          "support": 574
+        },
+        "SIDEWAYS": {
+          "precision": 0.36973478939157567,
+          "recall": 0.37859424920127793,
+          "f1": 0.3741120757695343,
+          "support": 626
+        },
+        "UP": {
+          "precision": 0.32241379310344825,
+          "recall": 0.30756578947368424,
+          "f1": 0.3148148148148148,
+          "support": 608
+        }
+      },
+      "macro_f1": 0.3324272523595835,
+      "weighted_f1": 0.3332949448047136,
+      "multiclass_log_loss": 24.022457043078624,
+      "confusion_matrix": [
+        [
+          179,
+          198,
+          197
+        ],
+        [
+          193,
+          237,
+          196
+        ],
+        [
+          215,
+          206,
+          187
+        ]
+      ],
+      "class_labels": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "model_path": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\models\\nifty_lightgbm.joblib",
+  "feature_importance_csv": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\models\\nifty_feature_importance.csv",
+  "feature_importance_json": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\models\\nifty_feature_importance.json",
+  "feature_schema_json": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\models\\nifty_feature_schema.json",
+  "training_config_json": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\models\\nifty_training_config.json",
+  "test_confusion_matrix_csv": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\models\\nifty_test_confusion_matrix.csv",
+  "trained_at": "2026-12-07T00:46:34.337120+05:30"
+}

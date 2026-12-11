@@ -1,0 +1,395 @@
+{
+  "correlation_method": "absolute Pearson correlation on training partition only",
+  "correlation_threshold": 0.95,
+  "correlated_pairs_removed": [
+    {
+      "feature_a": "atr_pct",
+      "feature_b": "atr_14",
+      "absolute_correlation": 0.9935967740183892,
+      "kept_by_training_importance": "atr_pct",
+      "removed": "atr_14"
+    },
+    {
+      "feature_a": "candle_range_pct",
+      "feature_b": "candle_range",
+      "absolute_correlation": 0.9962971382020873,
+      "kept_by_training_importance": "candle_range_pct",
+      "removed": "candle_range"
+    },
+    {
+      "feature_a": "candle_body",
+      "feature_b": "return_1",
+      "absolute_correlation": 0.9968469508753705,
+      "kept_by_training_importance": "candle_body",
+      "removed": "return_1"
+    },
+    {
+      "feature_a": "candle_body",
+      "feature_b": "candle_body_pct",
+      "absolute_correlation": 0.9989308187140219,
+      "kept_by_training_importance": "candle_body",
+      "removed": "candle_body_pct"
+    },
+    {
+      "feature_a": "distance_to_high_36",
+      "feature_b": "distance_to_resistance_36",
+      "absolute_correlation": 0.9999904851309247,
+      "kept_by_training_importance": "distance_to_high_36",
+      "removed": "distance_to_resistance_36"
+    },
+    {
+      "feature_a": "distance_to_resistance_12",
+      "feature_b": "distance_to_high_12",
+      "absolute_correlation": 0.9999963802388349,
+      "kept_by_training_importance": "distance_to_resistance_12",
+      "removed": "distance_to_high_12"
+    },
+    {
+      "feature_a": "close_to_ema_5",
+      "feature_b": "close_to_ema_9",
+      "absolute_correlation": 0.9603632672027733,
+      "kept_by_training_importance": "close_to_ema_5",
+      "removed": "close_to_ema_9"
+    },
+    {
+      "feature_a": "minute_of_day",
+      "feature_b": "session_progress",
+      "absolute_correlation": 0.9999999999999991,
+      "kept_by_training_importance": "minute_of_day",
+      "removed": "session_progress"
+    },
+    {
+      "feature_a": "macd_signal",
+      "feature_b": "macd",
+      "absolute_correlation": 0.9596701743624205,
+      "kept_by_training_importance": "macd_signal",
+      "removed": "macd"
+    },
+    {
+      "feature_a": "open",
+      "feature_b": "bollinger_upper",
+      "absolute_correlation": 0.9990900140662679,
+      "kept_by_training_importance": "open",
+      "removed": "bollinger_upper"
+    },
+    {
+      "feature_a": "distance_to_low_12",
+      "feature_b": "distance_to_support_12",
+      "absolute_correlation": 1.0,
+      "kept_by_training_importance": "distance_to_low_12",
+      "removed": "distance_to_support_12"
+    },
+    {
+      "feature_a": "return_3",
+      "feature_b": "roc_3",
+      "absolute_correlation": 1.0,
+      "kept_by_training_importance": "return_3",
+      "removed": "roc_3"
+    },
+    {
+      "feature_a": "open",
+      "feature_b": "high",
+      "absolute_correlation": 0.9999533708919042,
+      "kept_by_training_importance": "open",
+      "removed": "high"
+    },
+    {
+      "feature_a": "return_12",
+      "feature_b": "roc_12",
+      "absolute_correlation": 1.0,
+      "kept_by_training_importance": "return_12",
+      "removed": "roc_12"
+    },
+    {
+      "feature_a": "open",
+      "feature_b": "rolling_resistance_36",
+      "absolute_correlation": 0.9985311598398547,
+      "kept_by_training_importance": "open",
+      "removed": "rolling_resistance_36"
+    },
+    {
+      "feature_a": "open",
+      "feature_b": "ema_50",
+      "absolute_correlation": 0.9987736444350954,
+      "kept_by_training_importance": "open",
+      "removed": "ema_50"
+    },
+    {
+      "feature_a": "open",
+      "feature_b": "bollinger_lower",
+      "absolute_correlation": 0.9989268757104508,
+      "kept_by_training_importance": "open",
+      "removed": "bollinger_lower"
+    },
+    {
+      "feature_a": "open",
+      "feature_b": "low",
+      "absolute_correlation": 0.999947950767915,
+      "kept_by_training_importance": "open",
+      "removed": "low"
+    },
+    {
+      "feature_a": "open",
+      "feature_b": "close",
+      "absolute_correlation": 0.9999000448381538,
+      "kept_by_training_importance": "open",
+      "removed": "close"
+    },
+    {
+      "feature_a": "distance_to_low_36",
+      "feature_b": "distance_to_support_36",
+      "absolute_correlation": 1.0,
+      "kept_by_training_importance": "distance_to_low_36",
+      "removed": "distance_to_support_36"
+    },
+    {
+      "feature_a": "open",
+      "feature_b": "rolling_support_36",
+      "absolute_correlation": 0.9980283819739925,
+      "kept_by_training_importance": "open",
+      "removed": "rolling_support_36"
+    },
+    {
+      "feature_a": "open",
+      "feature_b": "bollinger_middle",
+      "absolute_correlation": 0.9994488702098631,
+      "kept_by_training_importance": "open",
+      "removed": "bollinger_middle"
+    },
+    {
+      "feature_a": "open",
+      "feature_b": "rolling_support_12",
+      "absolute_correlation": 0.9994726536634094,
+      "kept_by_training_importance": "open",
+      "removed": "rolling_support_12"
+    },
+    {
+      "feature_a": "open",
+      "feature_b": "ema_5",
+      "absolute_correlation": 0.9999524909614105,
+      "kept_by_training_importance": "open",
+      "removed": "ema_5"
+    },
+    {
+      "feature_a": "open",
+      "feature_b": "rolling_resistance_12",
+      "absolute_correlation": 0.999571753753268,
+      "kept_by_training_importance": "open",
+      "removed": "rolling_resistance_12"
+    },
+    {
+      "feature_a": "open",
+      "feature_b": "ema_20",
+      "absolute_correlation": 0.9996025029888923,
+      "kept_by_training_importance": "open",
+      "removed": "ema_20"
+    },
+    {
+      "feature_a": "return_6",
+      "feature_b": "roc_6",
+      "absolute_correlation": 1.0,
+      "kept_by_training_importance": "return_6",
+      "removed": "roc_6"
+    },
+    {
+      "feature_a": "lower_high",
+      "feature_b": "higher_high",
+      "absolute_correlation": 0.9957400312058159,
+      "kept_by_training_importance": "lower_high",
+      "removed": "higher_high"
+    },
+    {
+      "feature_a": "open",
+      "feature_b": "ema_9",
+      "absolute_correlation": 0.9998769436561599,
+      "kept_by_training_importance": "open",
+      "removed": "ema_9"
+    },
+    {
+      "feature_a": "is_bullish",
+      "feature_b": "is_bearish",
+      "absolute_correlation": 0.9943267507775062,
+      "kept_by_training_importance": "is_bullish",
+      "removed": "is_bearish"
+    },
+    {
+      "feature_a": "lower_low",
+      "feature_b": "higher_low",
+      "absolute_correlation": 0.9945531925224943,
+      "kept_by_training_importance": "lower_low",
+      "removed": "higher_low"
+    }
+  ],
+  "zero_gain_and_split_features": [
+    "bearish_choch",
+    "bullish_choch",
+    "higher_low",
+    "is_bearish",
+    "is_bullish"
+  ],
+  "top_20_by_gain": [
+    {
+      "feature": "atr_pct",
+      "gain": 3116.5398967266083
+    },
+    {
+      "feature": "atr_14",
+      "gain": 2473.8715493679047
+    },
+    {
+      "feature": "minute_of_day",
+      "gain": 1177.9612483978271
+    },
+    {
+      "feature": "previous_candle_return",
+      "gain": 1031.737161397934
+    },
+    {
+      "feature": "lower_wick",
+      "gain": 987.2735409736633
+    },
+    {
+      "feature": "rolling_range_36",
+      "gain": 944.2194738388062
+    },
+    {
+      "feature": "return_3",
+      "gain": 901.789628982544
+    },
+    {
+      "feature": "upper_wick",
+      "gain": 888.6433608531952
+    },
+    {
+      "feature": "candle_range_pct",
+      "gain": 867.7173998355865
+    },
+    {
+      "feature": "bollinger_width",
+      "gain": 832.3772437572479
+    },
+    {
+      "feature": "distance_to_low_12",
+      "gain": 827.7010486125946
+    },
+    {
+      "feature": "adx_14",
+      "gain": 816.0371091365814
+    },
+    {
+      "feature": "candle_range",
+      "gain": 673.3157856464386
+    },
+    {
+      "feature": "return_6",
+      "gain": 638.4648811817169
+    },
+    {
+      "feature": "macd_histogram",
+      "gain": 595.8882699012756
+    },
+    {
+      "feature": "rolling_range_12",
+      "gain": 594.5129783153534
+    },
+    {
+      "feature": "close_to_ema_5",
+      "gain": 549.3180003166199
+    },
+    {
+      "feature": "candle_body",
+      "gain": 534.6316533088684
+    },
+    {
+      "feature": "roc_24",
+      "gain": 493.46381998062134
+    },
+    {
+      "feature": "distance_to_low_36",
+      "gain": 479.17950987815857
+    }
+  ],
+  "top_20_by_split": [
+    {
+      "feature": "minute_of_day",
+      "split": 202
+    },
+    {
+      "feature": "previous_candle_return",
+      "split": 185
+    },
+    {
+      "feature": "lower_wick",
+      "split": 181
+    },
+    {
+      "feature": "atr_pct",
+      "split": 173
+    },
+    {
+      "feature": "return_3",
+      "split": 162
+    },
+    {
+      "feature": "atr_14",
+      "split": 156
+    },
+    {
+      "feature": "upper_wick",
+      "split": 153
+    },
+    {
+      "feature": "adx_14",
+      "split": 146
+    },
+    {
+      "feature": "distance_to_low_12",
+      "split": 140
+    },
+    {
+      "feature": "rolling_range_36",
+      "split": 135
+    },
+    {
+      "feature": "return_6",
+      "split": 120
+    },
+    {
+      "feature": "bollinger_width",
+      "split": 113
+    },
+    {
+      "feature": "macd_histogram",
+      "split": 109
+    },
+    {
+      "feature": "candle_range_pct",
+      "split": 103
+    },
+    {
+      "feature": "rolling_range_12",
+      "split": 103
+    },
+    {
+      "feature": "candle_body",
+      "split": 98
+    },
+    {
+      "feature": "close_to_ema_5",
+      "split": 93
+    },
+    {
+      "feature": "candle_range",
+      "split": 92
+    },
+    {
+      "feature": "roc_24",
+      "split": 92
+    },
+    {
+      "feature": "distance_to_low_36",
+      "split": 87
+    }
+  ],
+  "importance_ranking_source": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\models\\nifty_feature_importance.csv"
+}

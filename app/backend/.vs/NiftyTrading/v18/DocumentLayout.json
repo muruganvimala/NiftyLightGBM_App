@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\app\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F33453B-41AA-46EA-A9A3-8ECD1274DC1D}|NiftyTrading.Infrastructure\\NiftyTrading.Infrastructure.csproj|d:\\personal\\project_tut\\niftylightgbm_app\\app\\backend\\niftytrading.infrastructure\\predictiondbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F33453B-41AA-46EA-A9A3-8ECD1274DC1D}|NiftyTrading.Infrastructure\\NiftyTrading.Infrastructure.csproj|solutionrelative:niftytrading.infrastructure\\predictiondbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13B14D0D-9D71-4ECA-BD77-DB8B3114DCFC}|NiftyTrading.Api\\NiftyTrading.Api.csproj|d:\\personal\\project_tut\\niftylightgbm_app\\app\\backend\\niftytrading.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13B14D0D-9D71-4ECA-BD77-DB8B3114DCFC}|NiftyTrading.Api\\NiftyTrading.Api.csproj|solutionrelative:niftytrading.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13B14D0D-9D71-4ECA-BD77-DB8B3114DCFC}|NiftyTrading.Api\\NiftyTrading.Api.csproj|d:\\personal\\project_tut\\niftylightgbm_app\\app\\backend\\niftytrading.api\\predictionresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13B14D0D-9D71-4ECA-BD77-DB8B3114DCFC}|NiftyTrading.Api\\NiftyTrading.Api.csproj|solutionrelative:niftytrading.api\\predictionresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PredictionDbContext.cs",
+              "DocumentMoniker": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\app\\backend\\NiftyTrading.Infrastructure\\PredictionDbContext.cs",
+              "RelativeDocumentMoniker": "NiftyTrading.Infrastructure\\PredictionDbContext.cs",
+              "ToolTip": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\app\\backend\\NiftyTrading.Infrastructure\\PredictionDbContext.cs",
+              "RelativeToolTip": "NiftyTrading.Infrastructure\\PredictionDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T16:37:24.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\app\\backend\\NiftyTrading.Api\\Program.cs",
+              "RelativeDocumentMoniker": "NiftyTrading.Api\\Program.cs",
+              "ToolTip": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\app\\backend\\NiftyTrading.Api\\Program.cs",
+              "RelativeToolTip": "NiftyTrading.Api\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T16:16:19.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PredictionResponse.cs",
+              "DocumentMoniker": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\app\\backend\\NiftyTrading.Api\\PredictionResponse.cs",
+              "RelativeDocumentMoniker": "NiftyTrading.Api\\PredictionResponse.cs",
+              "ToolTip": "D:\\Personal\\Project_tut\\NiftyLightGBM_App\\app\\backend\\NiftyTrading.Api\\PredictionResponse.cs",
+              "RelativeToolTip": "NiftyTrading.Api\\PredictionResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T16:16:12.263Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

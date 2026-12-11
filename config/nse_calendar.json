@@ -1,0 +1,79 @@
+{
+  "calendar_version": "nse-verified-2024-12-09_2026-01-02-r2",
+  "exchange": "NSE",
+  "timezone": "Asia/Kolkata",
+  "coverage": {"start": "2024-12-09", "end": "2026-01-02"},
+  "regular_session": {"open": "09:15", "close": "15:30"},
+  "source": {
+    "name": "National Stock Exchange of India Limited, Capital Market Segment circulars (official)",
+    "status": "verified",
+    "authoritative_source": "NSE Exchange Communication circulars (nsearchives.nseindia.com), Capital Market Segment.",
+    "verified_on": "2026-12-10",
+    "verification_scope": "Verified only against the circulars listed below. Covers the trading holidays and the special sessions inside the coverage window. Later NSE circulars (revisions, cancellations, unscheduled sessions) were not checked. Dates outside the coverage window are unknown, not assumed.",
+    "circulars": [
+      {
+        "reference": "NSE/CMTR/59722", "circular_ref_no": "154/2023", "date": "2023-12-12",
+        "title": "Trading holidays for the calendar year 2024",
+        "url": "https://nsearchives.nseindia.com/content/circulars/CMTR59722.pdf",
+        "sha256": "7157229ba94c179d280dd0d732da56d0992c482e862fac72d9d3879626c77c8a",
+        "used_for": "2024-12-09 to 2024-12-31: the only listed holiday is 2024-12-25"
+      },
+      {
+        "reference": "NSE/CMTR/65587", "circular_ref_no": "170/2024", "date": "2024-12-13",
+        "title": "Trading holidays for the calendar year 2025",
+        "url": "https://nsearchives.nseindia.com/content/circulars/CMTR65587.pdf",
+        "sha256": "1e0f85615fbbcde9243dd6cafbbad4d9b581b8d2467fd9e27c0a4fe42a720c7d",
+        "used_for": "All 2025 holidays; lists 2025-10-21 (Diwali Laxmi Pujan) with Muhurat trading"
+      },
+      {
+        "reference": "NSE/CMTR/65729", "circular_ref_no": "172/2024", "date": "2024-12-23",
+        "title": "Live Trading Session on February 01, 2025 - Presentation of Union Budget",
+        "url": "https://nsearchives.nseindia.com/content/circulars/CMTR65729.pdf",
+        "sha256": "84d12e29654e75f77baa0b9064a26f6d0e4c3ff58e64df14e01247a0c15a91be",
+        "used_for": "Saturday 2025-02-01 live session, normal market 09:15-15:30"
+      },
+      {
+        "reference": "NSE/CMTR/70319", "circular_ref_no": "124/2025", "date": "2025-09-22",
+        "title": "Muhurat Trading session on account of Diwali",
+        "url": "https://nsearchives.nseindia.com/content/circulars/CMTR70319.pdf",
+        "sha256": "19b7d88003cb05eb8c6abdc8d1bfad5df821a17e4f9ae36f75e327a68a48d258",
+        "used_for": "Tuesday 2025-10-21 Muhurat session, normal market 13:45-14:45"
+      },
+      {
+        "reference": "NSE/CMTR/71775", "circular_ref_no": "172/2025", "date": "2025-12-12",
+        "title": "Trading holidays for the calendar year 2026",
+        "url": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf",
+        "sha256": "aa97e0afc0ce394097f2fc62631c68e3c2e4c7c23541ed35f21d9fc06b0dcacb",
+        "used_for": "2026-01-01 and 2026-01-02 are regular sessions: the first listed 2026 holiday is 2026-01-26"
+      }
+    ]
+  },
+  "holidays": [
+    {"date": "2024-12-25", "status": "verified", "evidence": "NSE/CMTR/59722", "note": "Christmas (Wednesday)"},
+    {"date": "2025-02-26", "status": "verified", "evidence": "NSE/CMTR/65587", "note": "Mahashivratri (Wednesday)"},
+    {"date": "2025-03-14", "status": "verified", "evidence": "NSE/CMTR/65587", "note": "Holi (Friday)"},
+    {"date": "2025-03-31", "status": "verified", "evidence": "NSE/CMTR/65587", "note": "Id-Ul-Fitr (Ramadan Eid) (Monday)"},
+    {"date": "2025-04-10", "status": "verified", "evidence": "NSE/CMTR/65587", "note": "Shri Mahavir Jayanti (Thursday)"},
+    {"date": "2025-04-14", "status": "verified", "evidence": "NSE/CMTR/65587", "note": "Dr. Baba Saheb Ambedkar Jayanti (Monday)"},
+    {"date": "2025-04-18", "status": "verified", "evidence": "NSE/CMTR/65587", "note": "Good Friday (Friday)"},
+    {"date": "2025-05-01", "status": "verified", "evidence": "NSE/CMTR/65587", "note": "Maharashtra Day (Thursday)"},
+    {"date": "2025-08-15", "status": "verified", "evidence": "NSE/CMTR/65587", "note": "Independence Day (Friday)"},
+    {"date": "2025-08-27", "status": "verified", "evidence": "NSE/CMTR/65587", "note": "Ganesh Chaturthi (Wednesday)"},
+    {"date": "2025-10-02", "status": "verified", "evidence": "NSE/CMTR/65587", "note": "Mahatma Gandhi Jayanti/Dussehra (Thursday)"},
+    {"date": "2025-10-22", "status": "verified", "evidence": "NSE/CMTR/65587", "note": "Diwali-Balipratipada (Wednesday)"},
+    {"date": "2025-11-05", "status": "verified", "evidence": "NSE/CMTR/65587", "note": "Prakash Gurpurb Sri Guru Nanak Dev (Wednesday)"},
+    {"date": "2025-12-25", "status": "verified", "evidence": "NSE/CMTR/65587", "note": "Christmas (Thursday)"}
+  ],
+  "special_sessions": [
+    {
+      "date": "2025-02-01", "session_type": "special_full", "open": "09:15", "close": "15:30",
+      "status": "verified", "evidence": "NSE/CMTR/65729",
+      "note": "Saturday live trading session for the Union Budget, standard market timings; normal market 09:15-15:30 (pre-open 09:00-09:08)"
+    },
+    {
+      "date": "2025-10-21", "session_type": "muhurat", "open": "13:45", "close": "14:45",
+      "status": "verified", "evidence": "NSE/CMTR/70319",
+      "note": "Diwali Muhurat trading; normal market 13:45-14:45 (pre-open 13:30-13:45). The day is a listed holiday for regular trading in NSE/CMTR/65587 (sr. 11, Diwali Laxmi Pujan)"
+    }
+  ]
+}

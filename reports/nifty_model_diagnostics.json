@@ -1,0 +1,1433 @@
+{
+  "generated_at": "2026-12-07T00:57:13.842567",
+  "test_period": {
+    "first": "2026-08-06T13:40:00+05:30",
+    "last": "2026-12-04T15:05:00+05:30",
+    "rows": 1808
+  },
+  "model": {
+    "accuracy": 0.3899336283185841,
+    "balanced_accuracy": 0.387173700146884,
+    "macro_f1": 0.38589365811794996,
+    "weighted_f1": 0.38830742426346543,
+    "multiclass_log_loss": 1.0785553815763251,
+    "multiclass_brier_score": 0.652892218955521,
+    "confusion_matrix": [
+      [
+        165,
+        182,
+        227
+      ],
+      [
+        146,
+        298,
+        182
+      ],
+      [
+        206,
+        160,
+        242
+      ]
+    ],
+    "class_metrics": {
+      "DOWN": {
+        "precision": 0.3191489361702128,
+        "recall": 0.2874564459930314,
+        "f1": 0.30247479376718606,
+        "support": 574
+      },
+      "SIDEWAYS": {
+        "precision": 0.465625,
+        "recall": 0.476038338658147,
+        "f1": 0.4707740916271722,
+        "support": 626
+      },
+      "UP": {
+        "precision": 0.3717357910906298,
+        "recall": 0.3980263157894737,
+        "f1": 0.38443208895949166,
+        "support": 608
+      }
+    }
+  },
+  "actual_class_distribution": {
+    "DOWN": 574,
+    "SIDEWAYS": 626,
+    "UP": 608
+  },
+  "predicted_class_distribution": {
+    "DOWN": 517,
+    "SIDEWAYS": 640,
+    "UP": 651
+  },
+  "baselines": {
+    "majority": {
+      "accuracy": 0.34623893805309736,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro_f1": 0.17145987400712134,
+      "weighted_f1": 0.17809825408483068,
+      "multiclass_log_loss": 23.5639371161153,
+      "multiclass_brier_score": 1.3075221238938053,
+      "confusion_matrix": [
+        [
+          0,
+          574,
+          0
+        ],
+        [
+          0,
+          626,
+          0
+        ],
+        [
+          0,
+          608,
+          0
+        ]
+      ],
+      "class_metrics": {
+        "DOWN": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 574
+        },
+        "SIDEWAYS": {
+          "precision": 0.34623893805309736,
+          "recall": 1.0,
+          "f1": 0.514379622021364,
+          "support": 626
+        },
+        "UP": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 608
+        }
+      }
+    },
+    "previous_candle_direction": {
+      "accuracy": 0.33351769911504425,
+      "balanced_accuracy": 0.33266890952347755,
+      "macro_f1": 0.3324272523595835,
+      "weighted_f1": 0.3332949448047136,
+      "multiclass_log_loss": 24.022457043078624,
+      "multiclass_brier_score": 1.3329646017699115,
+      "confusion_matrix": [
+        [
+          179,
+          198,
+          197
+        ],
+        [
+          193,
+          237,
+          196
+        ],
+        [
+          215,
+          206,
+          187
+        ]
+      ],
+      "class_metrics": {
+        "DOWN": {
+          "precision": 0.3049403747870528,
+          "recall": 0.3118466898954704,
+          "f1": 0.30835486649440136,
+          "support": 574
+        },
+        "SIDEWAYS": {
+          "precision": 0.36973478939157567,
+          "recall": 0.37859424920127793,
+          "f1": 0.3741120757695343,
+          "support": 626
+        },
+        "UP": {
+          "precision": 0.32241379310344825,
+          "recall": 0.30756578947368424,
+          "f1": 0.3148148148148148,
+          "support": 608
+        }
+      }
+    }
+  },
+  "feature_importance": {
+    "top_20_gain": [
+      {
+        "feature": "atr_pct",
+        "gain": 3116.5398967266083,
+        "split": 173
+      },
+      {
+        "feature": "atr_14",
+        "gain": 2473.8715493679047,
+        "split": 156
+      },
+      {
+        "feature": "minute_of_day",
+        "gain": 1177.9612483978271,
+        "split": 202
+      },
+      {
+        "feature": "previous_candle_return",
+        "gain": 1031.737161397934,
+        "split": 185
+      },
+      {
+        "feature": "lower_wick",
+        "gain": 987.2735409736633,
+        "split": 181
+      },
+      {
+        "feature": "rolling_range_36",
+        "gain": 944.2194738388062,
+        "split": 135
+      },
+      {
+        "feature": "return_3",
+        "gain": 901.789628982544,
+        "split": 162
+      },
+      {
+        "feature": "upper_wick",
+        "gain": 888.6433608531952,
+        "split": 153
+      },
+      {
+        "feature": "candle_range_pct",
+        "gain": 867.7173998355865,
+        "split": 103
+      },
+      {
+        "feature": "bollinger_width",
+        "gain": 832.3772437572479,
+        "split": 113
+      },
+      {
+        "feature": "distance_to_low_12",
+        "gain": 827.7010486125946,
+        "split": 140
+      },
+      {
+        "feature": "adx_14",
+        "gain": 816.0371091365814,
+        "split": 146
+      },
+      {
+        "feature": "candle_range",
+        "gain": 673.3157856464386,
+        "split": 92
+      },
+      {
+        "feature": "return_6",
+        "gain": 638.4648811817169,
+        "split": 120
+      },
+      {
+        "feature": "macd_histogram",
+        "gain": 595.8882699012756,
+        "split": 109
+      },
+      {
+        "feature": "rolling_range_12",
+        "gain": 594.5129783153534,
+        "split": 103
+      },
+      {
+        "feature": "close_to_ema_5",
+        "gain": 549.3180003166199,
+        "split": 93
+      },
+      {
+        "feature": "candle_body",
+        "gain": 534.6316533088684,
+        "split": 98
+      },
+      {
+        "feature": "roc_24",
+        "gain": 493.46381998062134,
+        "split": 92
+      },
+      {
+        "feature": "distance_to_low_36",
+        "gain": 479.17950987815857,
+        "split": 87
+      }
+    ],
+    "top_20_split": [
+      {
+        "feature": "minute_of_day",
+        "gain": 1177.9612483978271,
+        "split": 202
+      },
+      {
+        "feature": "previous_candle_return",
+        "gain": 1031.737161397934,
+        "split": 185
+      },
+      {
+        "feature": "lower_wick",
+        "gain": 987.2735409736633,
+        "split": 181
+      },
+      {
+        "feature": "atr_pct",
+        "gain": 3116.5398967266083,
+        "split": 173
+      },
+      {
+        "feature": "return_3",
+        "gain": 901.789628982544,
+        "split": 162
+      },
+      {
+        "feature": "atr_14",
+        "gain": 2473.8715493679047,
+        "split": 156
+      },
+      {
+        "feature": "upper_wick",
+        "gain": 888.6433608531952,
+        "split": 153
+      },
+      {
+        "feature": "adx_14",
+        "gain": 816.0371091365814,
+        "split": 146
+      },
+      {
+        "feature": "distance_to_low_12",
+        "gain": 827.7010486125946,
+        "split": 140
+      },
+      {
+        "feature": "rolling_range_36",
+        "gain": 944.2194738388062,
+        "split": 135
+      },
+      {
+        "feature": "return_6",
+        "gain": 638.4648811817169,
+        "split": 120
+      },
+      {
+        "feature": "bollinger_width",
+        "gain": 832.3772437572479,
+        "split": 113
+      },
+      {
+        "feature": "macd_histogram",
+        "gain": 595.8882699012756,
+        "split": 109
+      },
+      {
+        "feature": "candle_range_pct",
+        "gain": 867.7173998355865,
+        "split": 103
+      },
+      {
+        "feature": "rolling_range_12",
+        "gain": 594.5129783153534,
+        "split": 103
+      },
+      {
+        "feature": "candle_body",
+        "gain": 534.6316533088684,
+        "split": 98
+      },
+      {
+        "feature": "close_to_ema_5",
+        "gain": 549.3180003166199,
+        "split": 93
+      },
+      {
+        "feature": "candle_range",
+        "gain": 673.3157856464386,
+        "split": 92
+      },
+      {
+        "feature": "roc_24",
+        "gain": 493.46381998062134,
+        "split": 92
+      },
+      {
+        "feature": "distance_to_low_36",
+        "gain": 479.17950987815857,
+        "split": 87
+      }
+    ],
+    "zero_importance_features": [
+      "bearish_choch",
+      "bullish_choch",
+      "higher_low",
+      "is_bearish",
+      "is_bullish"
+    ],
+    "grouped_gain": {
+      "technical_indicators": 12543.547034978867,
+      "price_action": 7607.56259894371,
+      "market_structure": 6132.011656045914,
+      "other": 1546.2030987739563
+    },
+    "grouped_split": {
+      "technical_indicators": 1542,
+      "price_action": 1289,
+      "market_structure": 1038,
+      "other": 271
+    }
+  },
+  "redundant_features": [
+    {
+      "left": "return_3",
+      "right": "roc_3",
+      "absolute_correlation": 1.0
+    },
+    {
+      "left": "return_6",
+      "right": "roc_6",
+      "absolute_correlation": 1.0
+    },
+    {
+      "left": "return_12",
+      "right": "roc_12",
+      "absolute_correlation": 1.0
+    },
+    {
+      "left": "distance_to_low_12",
+      "right": "distance_to_support_12",
+      "absolute_correlation": 1.0
+    },
+    {
+      "left": "distance_to_low_36",
+      "right": "distance_to_support_36",
+      "absolute_correlation": 1.0
+    },
+    {
+      "left": "minute_of_day",
+      "right": "session_progress",
+      "absolute_correlation": 0.9999999999999964
+    },
+    {
+      "left": "distance_to_high_12",
+      "right": "distance_to_resistance_12",
+      "absolute_correlation": 0.9999940797224951
+    },
+    {
+      "left": "distance_to_high_36",
+      "right": "distance_to_resistance_36",
+      "absolute_correlation": 0.9999900266101831
+    },
+    {
+      "left": "ema_20",
+      "right": "bollinger_middle",
+      "absolute_correlation": 0.9999680602812724
+    },
+    {
+      "left": "ema_5",
+      "right": "ema_9",
+      "absolute_correlation": 0.9999670411947212
+    },
+    {
+      "left": "low",
+      "right": "close",
+      "absolute_correlation": 0.9999549641773541
+    },
+    {
+      "left": "open",
+      "right": "high",
+      "absolute_correlation": 0.9999507007854168
+    },
+    {
+      "left": "high",
+      "right": "close",
+      "absolute_correlation": 0.9999501926685048
+    },
+    {
+      "left": "open",
+      "right": "ema_5",
+      "absolute_correlation": 0.9999499699362026
+    },
+    {
+      "left": "open",
+      "right": "low",
+      "absolute_correlation": 0.9999462282813185
+    },
+    {
+      "left": "high",
+      "right": "ema_5",
+      "absolute_correlation": 0.9999351207173492
+    },
+    {
+      "left": "high",
+      "right": "low",
+      "absolute_correlation": 0.9999322374859366
+    },
+    {
+      "left": "low",
+      "right": "ema_5",
+      "absolute_correlation": 0.9999318019181233
+    },
+    {
+      "left": "close",
+      "right": "ema_5",
+      "absolute_correlation": 0.9999120855843555
+    },
+    {
+      "left": "open",
+      "right": "close",
+      "absolute_correlation": 0.9998947798859715
+    },
+    {
+      "left": "ema_9",
+      "right": "ema_20",
+      "absolute_correlation": 0.999878608802003
+    },
+    {
+      "left": "open",
+      "right": "ema_9",
+      "absolute_correlation": 0.9998699930302533
+    },
+    {
+      "left": "high",
+      "right": "ema_9",
+      "absolute_correlation": 0.9998405754117078
+    },
+    {
+      "left": "low",
+      "right": "ema_9",
+      "absolute_correlation": 0.9998351332001058
+    },
+    {
+      "left": "close",
+      "right": "ema_9",
+      "absolute_correlation": 0.9998007661414922
+    },
+    {
+      "left": "ema_9",
+      "right": "bollinger_middle",
+      "absolute_correlation": 0.9997870794307661
+    },
+    {
+      "left": "ema_9",
+      "right": "rolling_resistance_12",
+      "absolute_correlation": 0.9997618586807804
+    },
+    {
+      "left": "ema_20",
+      "right": "rolling_resistance_12",
+      "absolute_correlation": 0.9997439480146051
+    },
+    {
+      "left": "bollinger_upper",
+      "right": "rolling_resistance_12",
+      "absolute_correlation": 0.9997391398595866
+    },
+    {
+      "left": "ema_5",
+      "right": "ema_20",
+      "absolute_correlation": 0.9997380012647202
+    },
+    {
+      "left": "bollinger_lower",
+      "right": "rolling_support_12",
+      "absolute_correlation": 0.9997250951662389
+    },
+    {
+      "left": "ema_9",
+      "right": "rolling_support_12",
+      "absolute_correlation": 0.9997127229255913
+    },
+    {
+      "left": "ema_20",
+      "right": "rolling_support_12",
+      "absolute_correlation": 0.999705476269064
+    },
+    {
+      "left": "bollinger_middle",
+      "right": "rolling_resistance_12",
+      "absolute_correlation": 0.9997000080083013
+    },
+    {
+      "left": "bollinger_middle",
+      "right": "rolling_support_12",
+      "absolute_correlation": 0.9996778418803005
+    },
+    {
+      "left": "ema_5",
+      "right": "rolling_resistance_12",
+      "absolute_correlation": 0.9996712753174267
+    },
+    {
+      "left": "ema_20",
+      "right": "ema_50",
+      "absolute_correlation": 0.9996286680360027
+    },
+    {
+      "left": "ema_5",
+      "right": "rolling_support_12",
+      "absolute_correlation": 0.999611096287821
+    },
+    {
+      "left": "ema_5",
+      "right": "bollinger_middle",
+      "absolute_correlation": 0.9996015745315125
+    },
+    {
+      "left": "ema_50",
+      "right": "bollinger_middle",
+      "absolute_correlation": 0.9995936204463057
+    }
+  ],
+  "probability": {
+    "confidence_distribution": {
+      "mean": 0.4090518235981242,
+      "median": 0.39669305446167,
+      "minimum": 0.3344353178133867,
+      "maximum": 0.6205842488340378,
+      "count_above_0.50": 126,
+      "count_above_0.60": 3,
+      "count_above_0.70": 0
+    },
+    "confidence_buckets": [
+      {
+        "range": "0.33-0.40",
+        "count": 954,
+        "percentage": 52.76548672566371,
+        "accuracy": 0.33752620545073375,
+        "mean_confidence": 0.3718601286144522
+      },
+      {
+        "range": "0.40-0.50",
+        "count": 728,
+        "percentage": 40.26548672566372,
+        "accuracy": 0.4258241758241758,
+        "mean_confidence": 0.4354233304270081
+      },
+      {
+        "range": "0.50-0.60",
+        "count": 123,
+        "percentage": 6.803097345132743,
+        "accuracy": 0.5691056910569106,
+        "mean_confidence": 0.5364265123002431
+      },
+      {
+        "range": "0.60-0.70",
+        "count": 3,
+        "percentage": 0.16592920353982302,
+        "accuracy": 1.0,
+        "mean_confidence": 0.6141629344764468
+      }
+    ],
+    "class_reliability": [
+      {
+        "class": "DOWN",
+        "reliability_points": [
+          {
+            "mean_probability": 0.2679836989414059,
+            "observed_frequency": 0.27037037037037037,
+            "count": 540
+          },
+          {
+            "mean_probability": 0.34642009153894915,
+            "observed_frequency": 0.33965672990063234,
+            "count": 1107
+          },
+          {
+            "mean_probability": 0.4207607026284185,
+            "observed_frequency": 0.32298136645962733,
+            "count": 161
+          }
+        ]
+      },
+      {
+        "class": "SIDEWAYS",
+        "reliability_points": [
+          {
+            "mean_probability": 0.19341676910270342,
+            "observed_frequency": 0.14285714285714285,
+            "count": 14
+          },
+          {
+            "mean_probability": 0.2599202773030355,
+            "observed_frequency": 0.26903553299492383,
+            "count": 788
+          },
+          {
+            "mean_probability": 0.33822614608403023,
+            "observed_frequency": 0.3363309352517986,
+            "count": 556
+          },
+          {
+            "mean_probability": 0.4473674821395713,
+            "observed_frequency": 0.46788990825688076,
+            "count": 327
+          },
+          {
+            "mean_probability": 0.5365920957922314,
+            "observed_frequency": 0.575,
+            "count": 120
+          },
+          {
+            "mean_probability": 0.6141629344764468,
+            "observed_frequency": 1.0,
+            "count": 3
+          }
+        ]
+      },
+      {
+        "class": "UP",
+        "reliability_points": [
+          {
+            "mean_probability": 0.18361519922909167,
+            "observed_frequency": 0.19444444444444445,
+            "count": 36
+          },
+          {
+            "mean_probability": 0.25934736723377694,
+            "observed_frequency": 0.24282560706401765,
+            "count": 453
+          },
+          {
+            "mean_probability": 0.3488079663909889,
+            "observed_frequency": 0.35780669144981414,
+            "count": 1076
+          },
+          {
+            "mean_probability": 0.42898560320019463,
+            "observed_frequency": 0.4375,
+            "count": 240
+          },
+          {
+            "mean_probability": 0.5298031726207112,
+            "observed_frequency": 0.3333333333333333,
+            "count": 3
+          }
+        ]
+      }
+    ]
+  },
+  "time_performance": {
+    "monthly": {
+      "2026-08": {
+        "rows": 400,
+        "accuracy": 0.49,
+        "actual_distribution": {
+          "DOWN": 104,
+          "SIDEWAYS": 197,
+          "UP": 99
+        },
+        "prediction_distribution": {
+          "DOWN": 18,
+          "SIDEWAYS": 342,
+          "UP": 40
+        }
+      },
+      "2026-09": {
+        "rows": 462,
+        "accuracy": 0.3939393939393939,
+        "actual_distribution": {
+          "DOWN": 156,
+          "SIDEWAYS": 182,
+          "UP": 124
+        },
+        "prediction_distribution": {
+          "DOWN": 81,
+          "SIDEWAYS": 247,
+          "UP": 134
+        }
+      },
+      "2026-10": {
+        "rows": 440,
+        "accuracy": 0.36363636363636365,
+        "actual_distribution": {
+          "DOWN": 160,
+          "SIDEWAYS": 107,
+          "UP": 173
+        },
+        "prediction_distribution": {
+          "DOWN": 160,
+          "SIDEWAYS": 29,
+          "UP": 251
+        }
+      },
+      "2026-11": {
+        "rows": 418,
+        "accuracy": 0.3373205741626794,
+        "actual_distribution": {
+          "DOWN": 126,
+          "SIDEWAYS": 115,
+          "UP": 177
+        },
+        "prediction_distribution": {
+          "DOWN": 213,
+          "SIDEWAYS": 18,
+          "UP": 187
+        }
+      },
+      "2026-12": {
+        "rows": 88,
+        "accuracy": 0.29545454545454547,
+        "actual_distribution": {
+          "DOWN": 28,
+          "SIDEWAYS": 25,
+          "UP": 35
+        },
+        "prediction_distribution": {
+          "DOWN": 45,
+          "SIDEWAYS": 4,
+          "UP": 39
+        }
+      }
+    },
+    "weekly": {
+      "2026-08-03": {
+        "rows": 42,
+        "accuracy": 0.42857142857142855,
+        "actual_distribution": {
+          "DOWN": 14,
+          "SIDEWAYS": 18,
+          "UP": 10
+        },
+        "prediction_distribution": {
+          "DOWN": 12,
+          "SIDEWAYS": 20,
+          "UP": 10
+        }
+      },
+      "2026-08-10": {
+        "rows": 114,
+        "accuracy": 0.4473684210526316,
+        "actual_distribution": {
+          "DOWN": 31,
+          "SIDEWAYS": 52,
+          "UP": 31
+        },
+        "prediction_distribution": {
+          "DOWN": 2,
+          "SIDEWAYS": 109,
+          "UP": 3
+        }
+      },
+      "2026-08-17": {
+        "rows": 112,
+        "accuracy": 0.5803571428571429,
+        "actual_distribution": {
+          "DOWN": 26,
+          "SIDEWAYS": 67,
+          "UP": 19
+        },
+        "prediction_distribution": {
+          "DOWN": 0,
+          "SIDEWAYS": 107,
+          "UP": 5
+        }
+      },
+      "2026-08-24": {
+        "rows": 110,
+        "accuracy": 0.4909090909090909,
+        "actual_distribution": {
+          "DOWN": 24,
+          "SIDEWAYS": 54,
+          "UP": 32
+        },
+        "prediction_distribution": {
+          "DOWN": 4,
+          "SIDEWAYS": 92,
+          "UP": 14
+        }
+      },
+      "2026-08-31": {
+        "rows": 110,
+        "accuracy": 0.4090909090909091,
+        "actual_distribution": {
+          "DOWN": 36,
+          "SIDEWAYS": 44,
+          "UP": 30
+        },
+        "prediction_distribution": {
+          "DOWN": 8,
+          "SIDEWAYS": 74,
+          "UP": 28
+        }
+      },
+      "2026-09-07": {
+        "rows": 110,
+        "accuracy": 0.4636363636363636,
+        "actual_distribution": {
+          "DOWN": 35,
+          "SIDEWAYS": 51,
+          "UP": 24
+        },
+        "prediction_distribution": {
+          "DOWN": 8,
+          "SIDEWAYS": 84,
+          "UP": 18
+        }
+      },
+      "2026-09-14": {
+        "rows": 88,
+        "accuracy": 0.3522727272727273,
+        "actual_distribution": {
+          "DOWN": 25,
+          "SIDEWAYS": 37,
+          "UP": 26
+        },
+        "prediction_distribution": {
+          "DOWN": 26,
+          "SIDEWAYS": 29,
+          "UP": 33
+        }
+      },
+      "2026-09-21": {
+        "rows": 110,
+        "accuracy": 0.39090909090909093,
+        "actual_distribution": {
+          "DOWN": 40,
+          "SIDEWAYS": 35,
+          "UP": 35
+        },
+        "prediction_distribution": {
+          "DOWN": 20,
+          "SIDEWAYS": 61,
+          "UP": 29
+        }
+      },
+      "2026-09-28": {
+        "rows": 88,
+        "accuracy": 0.32954545454545453,
+        "actual_distribution": {
+          "DOWN": 39,
+          "SIDEWAYS": 24,
+          "UP": 25
+        },
+        "prediction_distribution": {
+          "DOWN": 26,
+          "SIDEWAYS": 13,
+          "UP": 49
+        }
+      },
+      "2026-10-05": {
+        "rows": 110,
+        "accuracy": 0.39090909090909093,
+        "actual_distribution": {
+          "DOWN": 46,
+          "SIDEWAYS": 21,
+          "UP": 43
+        },
+        "prediction_distribution": {
+          "DOWN": 31,
+          "SIDEWAYS": 23,
+          "UP": 56
+        }
+      },
+      "2026-10-12": {
+        "rows": 110,
+        "accuracy": 0.3181818181818182,
+        "actual_distribution": {
+          "DOWN": 38,
+          "SIDEWAYS": 31,
+          "UP": 41
+        },
+        "prediction_distribution": {
+          "DOWN": 52,
+          "SIDEWAYS": 4,
+          "UP": 54
+        }
+      },
+      "2026-10-19": {
+        "rows": 88,
+        "accuracy": 0.375,
+        "actual_distribution": {
+          "DOWN": 32,
+          "SIDEWAYS": 20,
+          "UP": 36
+        },
+        "prediction_distribution": {
+          "DOWN": 28,
+          "SIDEWAYS": 0,
+          "UP": 60
+        }
+      },
+      "2026-10-26": {
+        "rows": 110,
+        "accuracy": 0.36363636363636365,
+        "actual_distribution": {
+          "DOWN": 34,
+          "SIDEWAYS": 32,
+          "UP": 44
+        },
+        "prediction_distribution": {
+          "DOWN": 42,
+          "SIDEWAYS": 2,
+          "UP": 66
+        }
+      },
+      "2026-11-02": {
+        "rows": 110,
+        "accuracy": 0.36363636363636365,
+        "actual_distribution": {
+          "DOWN": 28,
+          "SIDEWAYS": 31,
+          "UP": 51
+        },
+        "prediction_distribution": {
+          "DOWN": 51,
+          "SIDEWAYS": 5,
+          "UP": 54
+        }
+      },
+      "2026-11-09": {
+        "rows": 88,
+        "accuracy": 0.25,
+        "actual_distribution": {
+          "DOWN": 26,
+          "SIDEWAYS": 26,
+          "UP": 36
+        },
+        "prediction_distribution": {
+          "DOWN": 49,
+          "SIDEWAYS": 3,
+          "UP": 36
+        }
+      },
+      "2026-11-16": {
+        "rows": 110,
+        "accuracy": 0.32727272727272727,
+        "actual_distribution": {
+          "DOWN": 29,
+          "SIDEWAYS": 36,
+          "UP": 45
+        },
+        "prediction_distribution": {
+          "DOWN": 65,
+          "SIDEWAYS": 2,
+          "UP": 43
+        }
+      },
+      "2026-11-23": {
+        "rows": 88,
+        "accuracy": 0.42045454545454547,
+        "actual_distribution": {
+          "DOWN": 38,
+          "SIDEWAYS": 11,
+          "UP": 39
+        },
+        "prediction_distribution": {
+          "DOWN": 41,
+          "SIDEWAYS": 0,
+          "UP": 47
+        }
+      },
+      "2026-11-30": {
+        "rows": 110,
+        "accuracy": 0.2909090909090909,
+        "actual_distribution": {
+          "DOWN": 33,
+          "SIDEWAYS": 36,
+          "UP": 41
+        },
+        "prediction_distribution": {
+          "DOWN": 52,
+          "SIDEWAYS": 12,
+          "UP": 46
+        }
+      }
+    },
+    "session_period": {
+      "afternoon_13:00-15:30": {
+        "rows": 1808,
+        "accuracy": 0.3899336283185841,
+        "actual_distribution": {
+          "DOWN": 574,
+          "SIDEWAYS": 626,
+          "UP": 608
+        },
+        "prediction_distribution": {
+          "DOWN": 517,
+          "SIDEWAYS": 640,
+          "UP": 651
+        }
+      }
+    }
+  },
+  "threshold_diagnostics": {
+    "1": {
+      "sideways_percentage": 17.893280290582027,
+      "down_percentage": 41.20902879875465,
+      "up_percentage": 40.89769091066332
+    },
+    "2": {
+      "sideways_percentage": 34.06555392199257,
+      "down_percentage": 33.001816137680535,
+      "up_percentage": 32.932629940326905
+    },
+    "3": {
+      "sideways_percentage": 48.023869238087,
+      "down_percentage": 25.962120556948886,
+      "up_percentage": 26.014010204964112
+    },
+    "5": {
+      "sideways_percentage": 68.29542506269999,
+      "down_percentage": 15.800397820634785,
+      "up_percentage": 15.904177116665224
+    },
+    "10": {
+      "sideways_percentage": 90.71175300527545,
+      "down_percentage": 4.860330364092364,
+      "up_percentage": 4.427916630632189
+    }
+  },
+  "monthly_target_distribution": {
+    "2024-12": {
+      "DOWN": {
+        "count": 138,
+        "percentage": 34.5
+      },
+      "SIDEWAYS": {
+        "count": 135,
+        "percentage": 33.75
+      },
+      "UP": {
+        "count": 127,
+        "percentage": 31.75
+      }
+    },
+    "2025-01": {
+      "DOWN": {
+        "count": 200,
+        "percentage": 34.78260869565217
+      },
+      "SIDEWAYS": {
+        "count": 169,
+        "percentage": 29.391304347826086
+      },
+      "UP": {
+        "count": 206,
+        "percentage": 35.82608695652174
+      }
+    },
+    "2025-02": {
+      "DOWN": {
+        "count": 167,
+        "percentage": 33.4
+      },
+      "SIDEWAYS": {
+        "count": 168,
+        "percentage": 33.6
+      },
+      "UP": {
+        "count": 165,
+        "percentage": 33.0
+      }
+    },
+    "2025-03": {
+      "DOWN": {
+        "count": 162,
+        "percentage": 34.10526315789474
+      },
+      "SIDEWAYS": {
+        "count": 156,
+        "percentage": 32.8421052631579
+      },
+      "UP": {
+        "count": 157,
+        "percentage": 33.05263157894737
+      }
+    },
+    "2025-04": {
+      "DOWN": {
+        "count": 148,
+        "percentage": 31.157894736842106
+      },
+      "SIDEWAYS": {
+        "count": 185,
+        "percentage": 38.94736842105263
+      },
+      "UP": {
+        "count": 142,
+        "percentage": 29.894736842105264
+      }
+    },
+    "2025-05": {
+      "DOWN": {
+        "count": 176,
+        "percentage": 33.523809523809526
+      },
+      "SIDEWAYS": {
+        "count": 167,
+        "percentage": 31.80952380952381
+      },
+      "UP": {
+        "count": 182,
+        "percentage": 34.666666666666664
+      }
+    },
+    "2025-06": {
+      "DOWN": {
+        "count": 166,
+        "percentage": 31.61904761904762
+      },
+      "SIDEWAYS": {
+        "count": 213,
+        "percentage": 40.57142857142857
+      },
+      "UP": {
+        "count": 146,
+        "percentage": 27.80952380952381
+      }
+    },
+    "2025-07": {
+      "DOWN": {
+        "count": 169,
+        "percentage": 29.391304347826086
+      },
+      "SIDEWAYS": {
+        "count": 235,
+        "percentage": 40.869565217391305
+      },
+      "UP": {
+        "count": 171,
+        "percentage": 29.73913043478261
+      }
+    },
+    "2025-08": {
+      "DOWN": {
+        "count": 146,
+        "percentage": 30.736842105263158
+      },
+      "SIDEWAYS": {
+        "count": 186,
+        "percentage": 39.1578947368421
+      },
+      "UP": {
+        "count": 143,
+        "percentage": 30.105263157894736
+      }
+    },
+    "2025-09": {
+      "DOWN": {
+        "count": 157,
+        "percentage": 28.545454545454547
+      },
+      "SIDEWAYS": {
+        "count": 234,
+        "percentage": 42.54545454545455
+      },
+      "UP": {
+        "count": 159,
+        "percentage": 28.90909090909091
+      }
+    },
+    "2025-10": {
+      "DOWN": {
+        "count": 169,
+        "percentage": 33.8
+      },
+      "SIDEWAYS": {
+        "count": 160,
+        "percentage": 32.0
+      },
+      "UP": {
+        "count": 171,
+        "percentage": 34.2
+      }
+    },
+    "2025-11": {
+      "DOWN": {
+        "count": 154,
+        "percentage": 32.421052631578945
+      },
+      "SIDEWAYS": {
+        "count": 182,
+        "percentage": 38.31578947368421
+      },
+      "UP": {
+        "count": 139,
+        "percentage": 29.263157894736842
+      }
+    },
+    "2025-12": {
+      "DOWN": {
+        "count": 152,
+        "percentage": 27.636363636363637
+      },
+      "SIDEWAYS": {
+        "count": 252,
+        "percentage": 45.81818181818182
+      },
+      "UP": {
+        "count": 146,
+        "percentage": 26.545454545454547
+      }
+    },
+    "2026-01": {
+      "DOWN": {
+        "count": 168,
+        "percentage": 33.6
+      },
+      "SIDEWAYS": {
+        "count": 148,
+        "percentage": 29.6
+      },
+      "UP": {
+        "count": 184,
+        "percentage": 36.8
+      }
+    },
+    "2026-02": {
+      "DOWN": {
+        "count": 185,
+        "percentage": 35.23809523809524
+      },
+      "SIDEWAYS": {
+        "count": 151,
+        "percentage": 28.761904761904763
+      },
+      "UP": {
+        "count": 189,
+        "percentage": 36.0
+      }
+    },
+    "2026-03": {
+      "DOWN": {
+        "count": 207,
+        "percentage": 43.578947368421055
+      },
+      "SIDEWAYS": {
+        "count": 82,
+        "percentage": 17.263157894736842
+      },
+      "UP": {
+        "count": 186,
+        "percentage": 39.1578947368421
+      }
+    },
+    "2026-04": {
+      "DOWN": {
+        "count": 164,
+        "percentage": 32.8
+      },
+      "SIDEWAYS": {
+        "count": 135,
+        "percentage": 27.0
+      },
+      "UP": {
+        "count": 201,
+        "percentage": 40.2
+      }
+    },
+    "2026-05": {
+      "DOWN": {
+        "count": 184,
+        "percentage": 38.73684210526316
+      },
+      "SIDEWAYS": {
+        "count": 123,
+        "percentage": 25.894736842105264
+      },
+      "UP": {
+        "count": 168,
+        "percentage": 35.36842105263158
+      }
+    },
+    "2026-06": {
+      "DOWN": {
+        "count": 174,
+        "percentage": 33.142857142857146
+      },
+      "SIDEWAYS": {
+        "count": 167,
+        "percentage": 31.80952380952381
+      },
+      "UP": {
+        "count": 184,
+        "percentage": 35.04761904761905
+      }
+    },
+    "2026-07": {
+      "DOWN": {
+        "count": 188,
+        "percentage": 32.69565217391305
+      },
+      "SIDEWAYS": {
+        "count": 204,
+        "percentage": 35.47826086956522
+      },
+      "UP": {
+        "count": 183,
+        "percentage": 31.82608695652174
+      }
+    },
+    "2026-08": {
+      "DOWN": {
+        "count": 127,
+        "percentage": 26.906779661016948
+      },
+      "SIDEWAYS": {
+        "count": 225,
+        "percentage": 47.66949152542373
+      },
+      "UP": {
+        "count": 120,
+        "percentage": 25.423728813559322
+      }
+    },
+    "2026-09": {
+      "DOWN": {
+        "count": 156,
+        "percentage": 33.76623376623377
+      },
+      "SIDEWAYS": {
+        "count": 182,
+        "percentage": 39.39393939393939
+      },
+      "UP": {
+        "count": 124,
+        "percentage": 26.83982683982684
+      }
+    },
+    "2026-10": {
+      "DOWN": {
+        "count": 160,
+        "percentage": 36.36363636363637
+      },
+      "SIDEWAYS": {
+        "count": 107,
+        "percentage": 24.318181818181817
+      },
+      "UP": {
+        "count": 173,
+        "percentage": 39.31818181818182
+      }
+    },
+    "2026-11": {
+      "DOWN": {
+        "count": 126,
+        "percentage": 30.14354066985646
+      },
+      "SIDEWAYS": {
+        "count": 115,
+        "percentage": 27.51196172248804
+      },
+      "UP": {
+        "count": 177,
+        "percentage": 42.344497607655505
+      }
+    },
+    "2026-12": {
+      "DOWN": {
+        "count": 28,
+        "percentage": 31.818181818181817
+      },
+      "SIDEWAYS": {
+        "count": 25,
+        "percentage": 28.40909090909091
+      },
+      "UP": {
+        "count": 35,
+        "percentage": 39.77272727272727
+      }
+    }
+  }
+}
